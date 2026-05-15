@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es" data-page="calendar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calendario | UACJ Smart Campus</title>
+  <link rel="stylesheet" href="css/style.css?v=20260514m58">
+</head>
+<body>
+  <div class="app-loader" data-loader aria-label="Estado del sistema"><div class="loader-orbit"></div><span class="loader-line" aria-hidden="true"></span></div>
+  <canvas class="particle-canvas" data-particles></canvas>
+  <div class="page-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">U</span><span><strong>Smart Campus</strong><small>Calendario</small></span></a>
+      <nav class="side-nav">
+        <a href="dashboard-student.html" data-nav-link="student"><i data-lucide="layout-dashboard"></i> Inicio</a>
+        <a href="subjects.html" data-nav-link="subjects"><i data-lucide="book-open"></i> Materias</a>
+        <a href="curriculum.html" data-nav-link="curriculum"><i data-lucide="network"></i> Mapa curricular</a>
+        <a href="enrollment.html" data-nav-link="enrollment"><i data-lucide="clipboard-check"></i> Inscripcion</a>
+        <a href="calendar.html" data-nav-link="calendar"><i data-lucide="calendar-days"></i> Calendario</a>
+        <a href="notifications.html" data-nav-link="notifications"><i data-lucide="bell"></i> Avisos</a>
+        <a href="payments.html" data-nav-link="payments"><i data-lucide="credit-card"></i> Pagos</a>
+        <a href="settings.html" data-nav-link="settings"><i data-lucide="settings"></i> Ajustes</a>
+        <a href="support.html" data-nav-link="support" class="support-link"><i data-lucide="circle-help"></i> Soporte</a>
+      </nav>
+    </aside>
+    <main class="page-main">
+      <header class="dashboard-topbar">
+        <button class="icon-button" type="button" data-sidebar-toggle aria-label="Mostrar menu"><i data-lucide="menu"></i></button>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema"><i data-lucide="sun"></i><span>Tema</span></button>
+      </header>
+      <section class="page-content calendar-page">
+        <div class="page-title calendar-title reveal">
+          <div>
+            <span class="eyebrow">Fechas críticas</span>
+            <h1>Calendario académico</h1>
+            <p>Eventos clave de inscripción, pagos, validación, días inhábiles y cierre de ajustes sincronizados en una sola vista.</p>
+          </div>
+          <div class="calendar-title-actions">
+            <button class="button button-primary" type="button" data-google-sync><i data-lucide="calendar-sync"></i> Sincronizar Google Calendar</button>
+            <button class="button button-ghost" type="button" data-calendar-export><i data-lucide="download"></i> Exportar ICS</button>
+          </div>
+        </div>
+        <section class="calendar-command-grid calendar-intel-grid reveal" aria-label="Radar avanzado de calendario academico">
+          <article class="holiday-orbit-panel calendar-keydate-panel content-panel" data-holiday-module aria-label="Fechas importantes, pausas y entregas proximas">
+            <div class="holiday-orbit-bg" aria-hidden="true"></div>
+            <div class="panel-header">
+              <div>
+                <span class="eyebrow">Radar academico</span>
+                <h2>Orbitas de pausas y entregas clave</h2>
+              </div>
+              <span class="chip warning" data-calendar-sync-status>Listo</span>
+            </div>
+            <div class="calendar-sync-meter compact-meter" aria-hidden="true"><span data-calendar-sync-meter></span></div>
+            <div class="holiday-orbit-stage holiday-radar-stage" data-holiday-stage>
+              <button class="holiday-node is-major" type="button" data-holiday-burst data-holiday="13 mayo - Validacion de matricula" style="--x:8%;--y:58%;--d:0s;">
+                <strong>13</strong><span>May</span><small>Matricula</small>
+              </button>
+              <button class="holiday-node" type="button" data-holiday-burst data-holiday="15 mayo - Limite de pago" style="--x:20%;--y:25%;--d:.18s;">
+                <strong>15</strong><span>May</span><small>Pago</small>
+              </button>
+              <button class="holiday-node" type="button" data-holiday-burst data-holiday="17 mayo - Entrega de proyecto IA" style="--x:32%;--y:64%;--d:.36s;">
+                <strong>17</strong><span>May</span><small>Proyecto</small>
+              </button>
+              <button class="holiday-node is-major" type="button" data-holiday-burst data-holiday="18 mayo - Ventana de seleccion" style="--x:45%;--y:30%;--d:.54s;">
+                <strong>18</strong><span>May</span><small>Seleccion</small>
+              </button>
+              <button class="holiday-node" type="button" data-holiday-burst data-holiday="21 mayo - Cierre de ajustes" style="--x:57%;--y:66%;--d:.72s;">
+                <strong>21</strong><span>May</span><small>Ajustes</small>
+              </button>
+              <button class="holiday-node is-major" type="button" data-holiday-burst data-holiday="16 septiembre - Dia inhabil" style="--x:70%;--y:24%;--d:.9s;">
+                <strong>16</strong><span>Sep</span><small>Inhabil</small>
+              </button>
+              <button class="holiday-node" type="button" data-holiday-burst data-holiday="2 noviembre - Pausa academica" style="--x:81%;--y:60%;--d:1.08s;">
+                <strong>02</strong><span>Nov</span><small>Pausa</small>
+              </button>
+              <button class="holiday-node is-major" type="button" data-holiday-burst data-holiday="16 noviembre - Dia inhabil" style="--x:92%;--y:30%;--d:1.26s;">
+                <strong>16</strong><span>Nov</span><small>Inhabil</small>
+              </button>
+            </div>
+            <div class="keydate-strip" aria-label="Resumen de fechas importantes">
+              <span><strong>Pago</strong> 15 mayo</span>
+              <span><strong>Proyecto</strong> 17 mayo</span>
+              <span><strong>Seleccion</strong> 18 mayo</span>
+              <span><strong>Cierre</strong> 21 mayo</span>
+            </div>
+            <p data-holiday-detail>Selecciona una fecha para detonar el aviso visual y reordenar pagos, entregas, tareas o ajustes antes del cierre academico.</p>
+          </article>
+        </section>
+        <section class="admin-grid">
+          <article class="content-panel reveal"><div class="panel-header"><h2>Ruta de inscripción</h2><span class="chip warning">Semana pico</span></div><div class="timeline">
+            <div class="timeline-item"><span class="timeline-dot"></span><div><strong>13 mayo</strong><p>Validación de matrícula y adeudos.</p></div></div>
+            <div class="timeline-item"><span class="timeline-dot"></span><div><strong>15 mayo</strong><p>Fecha límite de pago de inscripción.</p></div></div>
+            <div class="timeline-item"><span class="timeline-dot"></span><div><strong>18 mayo</strong><p>Ventana de selección de materias recomendadas.</p></div></div>
+            <div class="timeline-item"><span class="timeline-dot"></span><div><strong>21 mayo</strong><p>Cierre de ajustes y confirmación final.</p></div></div>
+          </div></article>
+          <article class="content-panel reveal"><div class="panel-header"><h2>Estados esperados</h2><span class="chip success">Guiado</span></div><div class="signal-list">
+            <article class="list-item"><div><strong>Pago liberado</strong><p>Evita bloqueo antes de seleccionar materias.</p></div><span class="chip success">Crítico</span></article>
+            <article class="list-item"><div><strong>Horario compatible</strong><p>Validado por el flujo guiado de inscripción.</p></div><span class="chip">Automático</span></article>
+            <article class="list-item"><div><strong>Notificación final</strong><p>Se genera al confirmar la inscripción.</p></div><span class="chip warning">Pendiente</span></article>
+          </div></article>
+        </section>
+        <section class="content-panel faq-section reveal" data-faq-module data-faq-context="calendar"></section>
+      </section>
+    </main>
+  </div>
+  <script async src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" onload="window.CampusUI?.refreshIcons?.()"></script>
+  <script src="js/db-adapter.js?v=20260513p3"></script>
+  <script src="js/auth-service.js?v=20260513p3"></script>
+  <script src="js/campus-repository.js?v=20260513p3"></script>
+  <script src="js/fake-backend.js?v=20260514f"></script>
+  <script src="js/theme.js?v=20260513c"></script>
+  <script src="js/universe-background.js?v=20260513u"></script>
+  <script src="js/cinematic-ui.js?v=20260513c"></script>
+  <script src="js/cosmic-transitions.js?v=20260513u"></script>
+  <script src="js/animations.js?v=20260513c"></script>
+  <script src="js/calendar.js?v=20260514b"></script>
+  <script src="js/faq.js?v=20260514c"></script>
+  <script src="js/app.js?v=20260514d"></script>
+  <script src="js/search.js?v=20260514b"></script>
+  <script src="js/quick-menu.js?v=20260514d"></script>
+  <script src="js/action-tooltips.js?v=20260514b"></script>
+  <script src="js/animation-orchestrator.js?v=20260514c"></script>
+  <script src="js/motion-presets.js?v=20260514m58"></script>
+  <script src="js/motion-controller.js?v=20260514v12"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

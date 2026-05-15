@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es" data-page="support">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soporte | UACJ Smart Campus</title>
+  <link rel="stylesheet" href="css/style.css?v=20260514m58">
+</head>
+<body>
+  <div class="app-loader" data-loader aria-label="Estado del sistema"><div class="loader-orbit"></div><span class="loader-line" aria-hidden="true"></span></div>
+  <canvas class="particle-canvas" data-particles></canvas>
+  <div class="page-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">U</span><span><strong>Smart Campus</strong><small>Soporte</small></span></a>
+      <nav class="side-nav">
+        <a href="dashboard-student.html" data-nav-link="student"><i data-lucide="layout-dashboard"></i> Inicio</a>
+        <a href="subjects.html" data-nav-link="subjects"><i data-lucide="book-open"></i> Materias</a>
+        <a href="curriculum.html" data-nav-link="curriculum"><i data-lucide="network"></i> Mapa curricular</a>
+        <a href="enrollment.html" data-nav-link="enrollment"><i data-lucide="clipboard-check"></i> Inscripcion</a>
+        <a href="calendar.html" data-nav-link="calendar"><i data-lucide="calendar-days"></i> Calendario</a>
+        <a href="notifications.html" data-nav-link="notifications"><i data-lucide="bell"></i> Avisos</a>
+        <a href="payments.html" data-nav-link="payments"><i data-lucide="credit-card"></i> Pagos</a>
+        <a href="settings.html" data-nav-link="settings"><i data-lucide="settings"></i> Ajustes</a>
+        <a href="support.html" data-nav-link="support" class="support-link"><i data-lucide="circle-help"></i> Soporte</a>
+      </nav>
+    </aside>
+    <main class="page-main">
+      <header class="dashboard-topbar">
+        <button class="icon-button" type="button" data-sidebar-toggle aria-label="Mostrar menu"><i data-lucide="menu"></i></button>
+        <button class="icon-button search-trigger" type="button" data-global-search-open aria-label="Mostrar busqueda global"><i data-lucide="search"></i><span class="sr-only">Buscar</span></button>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema"><i data-lucide="sun"></i><span>Tema</span></button>
+      </header>
+      <section class="page-content">
+        <div class="page-title reveal"><div><span class="eyebrow">Recuperación de errores</span><h1>Soporte y FAQ</h1><p>Ayuda contextual para reducir incertidumbre durante la inscripción.</p></div><span class="chip success">Autoservicio</span></div>
+        <section class="doc-grid">
+          <article class="doc-card reveal" data-search-item="support"><h3>No puedo inscribir una materia</h3><p>Revisa si existe choque de horario, cupo crítico, requisito pendiente o adeudo. El flujo guiado muestra la causa y el siguiente paso.</p><span class="chip warning">Prevención</span></article>
+          <article class="doc-card reveal" data-search-item="support"><h3>El pago no aparece liberado</h3><p>En Pagos, usa el boton Pagar. El recibo se guarda localmente y actualiza el estado academico.</p><span class="chip success">Recibo</span></article>
+          <article class="doc-card reveal" data-search-item="support"><h3>Quiero reiniciar la presentacion</h3><p>Desde Ajustes usa Restaurar portal para volver a los datos base, avisos no leidos y pagos pendientes.</p><span class="chip">Reset</span></article>
+          <article class="doc-card reveal" data-search-item="support"><h3>¿Por qué existe este rediseño?</h3><p>La propuesta centraliza módulos, baja carga cognitiva, muestra estado visible y previene errores frecuentes.</p><span class="chip success">IHC</span></article>
+          <article class="doc-card reveal" data-search-item="support"><h3>¿Funciona sin backend?</h3><p>Si. El portal usa servicios locales y localStorage para simular persistencia y preparar una base de datos real futura.</p><span class="chip">Persistencia local</span></article>
+          <article class="doc-card reveal" data-search-item="support"><h3>¿Cómo se despliega?</h3><p>Es estático y compatible con GitHub Pages, Netlify o hosting equivalente. Consulta la guía de despliegue.</p><span class="chip success">Hosting estático</span></article>
+        </section>
+        <section class="content-panel faq-section reveal" data-faq-module data-faq-context="support"></section>
+      </section>
+    </main>
+  </div>
+  <script async src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" onload="window.CampusUI?.refreshIcons?.()"></script>
+  <script src="js/db-adapter.js?v=20260513p3"></script>
+  <script src="js/auth-service.js?v=20260513p3"></script>
+  <script src="js/campus-repository.js?v=20260513p3"></script>
+  <script src="js/fake-backend.js?v=20260514f"></script>
+  <script src="js/theme.js?v=20260513c"></script>
+  <script src="js/universe-background.js?v=20260513u"></script>
+  <script src="js/cinematic-ui.js?v=20260513c"></script>
+  <script src="js/cosmic-transitions.js?v=20260513u"></script>
+  <script src="js/animations.js?v=20260513c"></script>
+  <script src="js/faq.js?v=20260514c"></script>
+  <script src="js/app.js?v=20260514d"></script>
+  <script src="js/search.js?v=20260514b"></script>
+  <script src="js/quick-menu.js?v=20260514d"></script>
+  <script src="js/action-tooltips.js?v=20260514b"></script>
+  <script src="js/animation-orchestrator.js?v=20260514c"></script>
+  <script src="js/motion-presets.js?v=20260514m58"></script>
+  <script src="js/motion-controller.js?v=20260514v12"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

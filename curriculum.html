@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" data-page="curriculum">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa Curricular | UACJ Smart Campus</title>
+  <link rel="stylesheet" href="css/style.css?v=20260514m58">
+</head>
+<body>
+  <div class="app-loader" data-loader aria-label="Estado del sistema"><div class="loader-orbit"></div><span class="loader-line" aria-hidden="true"></span></div>
+  <canvas class="particle-canvas" data-particles></canvas>
+  <div class="page-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">U</span><span><strong>Smart Campus</strong><small>Mapa curricular</small></span></a>
+      <nav class="side-nav">
+        <a href="dashboard-student.html" data-nav-link="student"><i data-lucide="layout-dashboard"></i> Inicio</a>
+        <a href="subjects.html" data-nav-link="subjects"><i data-lucide="book-open"></i> Materias</a>
+        <a href="curriculum.html" data-nav-link="curriculum"><i data-lucide="network"></i> Mapa curricular</a>
+        <a href="enrollment.html" data-nav-link="enrollment"><i data-lucide="clipboard-check"></i> Inscripcion</a>
+        <a href="calendar.html" data-nav-link="calendar"><i data-lucide="calendar-days"></i> Calendario</a>
+        <a href="notifications.html" data-nav-link="notifications"><i data-lucide="bell"></i> Avisos</a>
+        <a href="payments.html" data-nav-link="payments"><i data-lucide="credit-card"></i> Pagos</a>
+        <a href="settings.html" data-nav-link="settings"><i data-lucide="settings"></i> Ajustes</a>
+        <a href="support.html" data-nav-link="support" class="support-link"><i data-lucide="circle-help"></i> Soporte</a>
+      </nav>
+    </aside>
+    <main class="page-main">
+      <header class="dashboard-topbar">
+        <button class="icon-button" type="button" data-sidebar-toggle aria-label="Mostrar menu"><i data-lucide="menu"></i></button>
+        <span class="chip success">72% avance</span>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema"><i data-lucide="sun"></i><span>Tema</span></button>
+      </header>
+      <section class="page-content">
+        <div class="page-title reveal"><div><span class="eyebrow">Planeación académica</span><h1>Mapa curricular</h1><p>Nodos cursados, activos y recomendados para tomar decisiones con menor carga cognitiva.</p></div><a class="button button-primary" href="subjects.html"><i data-lucide="filter"></i> Ver materias</a></div>
+        <section class="impact-grid">
+          <article class="impact-card reveal"><h3>Cursadas</h3><strong class="stat-value">38</strong><p>Materias aprobadas y acreditadas.</p><span class="chip success">Desbloqueado</span></article>
+          <article class="impact-card reveal"><h3>Activas</h3><strong class="stat-value">6</strong><p>Materias actuales con seguimiento.</p><span class="chip warning">En curso</span></article>
+          <article class="impact-card reveal"><h3>Recomendadas</h3><strong class="stat-value">4</strong><p>Opciones sugeridas para inscripción.</p><span class="chip">Wizard</span></article>
+        </section>
+        <article class="content-panel reveal">
+          <div class="panel-header"><h2>Ruta sugerida</h2><span class="chip success">Sin prerequisitos críticos</span></div>
+          <div class="schedule-grid">
+            <div class="schedule-cell"><strong>Sem 4</strong></div><div class="schedule-cell schedule-class">Estructuras de Datos</div><div class="schedule-cell schedule-class">Bases de Datos</div><div class="schedule-cell">Probabilidad</div><div class="schedule-cell">Redes</div><div class="schedule-cell">Inglés</div>
+            <div class="schedule-cell"><strong>Sem 5</strong></div><div class="schedule-cell schedule-class">IHC</div><div class="schedule-cell schedule-class">Sistemas Inteligentes</div><div class="schedule-cell">Ciberseguridad</div><div class="schedule-cell">Nube</div><div class="schedule-cell">Optativa</div>
+            <div class="schedule-cell"><strong>Sem 6</strong></div><div class="schedule-cell schedule-class">ML Aplicado</div><div class="schedule-cell schedule-class">Productos con IA</div><div class="schedule-cell">Proyecto Integrador</div><div class="schedule-cell">Ética</div><div class="schedule-cell">Servicio</div>
+          </div>
+        </article>
+        <section class="content-panel faq-section reveal" data-faq-module data-faq-context="curriculum"></section>
+      </section>
+    </main>
+  </div>
+  <script async src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" onload="window.CampusUI?.refreshIcons?.()"></script>
+  <script src="js/db-adapter.js?v=20260513p3"></script>
+  <script src="js/auth-service.js?v=20260513p3"></script>
+  <script src="js/campus-repository.js?v=20260513p3"></script>
+  <script src="js/fake-backend.js?v=20260514f"></script>
+  <script src="js/theme.js?v=20260513c"></script>
+  <script src="js/universe-background.js?v=20260513u"></script>
+  <script src="js/cinematic-ui.js?v=20260513c"></script>
+  <script src="js/cosmic-transitions.js?v=20260513u"></script>
+  <script src="js/animations.js?v=20260513c"></script>
+  <script src="js/curriculum.js?v=20260514m58"></script>
+  <script src="js/faq.js?v=20260514c"></script>
+  <script src="js/app.js?v=20260514d"></script>
+  <script src="js/search.js?v=20260514b"></script>
+  <script src="js/quick-menu.js?v=20260514d"></script>
+  <script src="js/action-tooltips.js?v=20260514b"></script>
+  <script src="js/animation-orchestrator.js?v=20260514c"></script>
+  <script src="js/motion-presets.js?v=20260514m58"></script>
+  <script src="js/motion-controller.js?v=20260514v12"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

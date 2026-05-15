@@ -1,0 +1,112 @@
+:root {
+
+    /* ============================================
+       COLORS
+    ============================================ */
+
+    --primary-color: #002B5B;
+    --secondary-color: #05070C;
+
+    --accent-color: #D6B45A;
+    --purple-color: #6D3FF2;
+
+    --dark-bg: #05070C;
+    --dark-surface: #0B0F18;
+
+    --glass-bg:
+        rgba(255,255,255,0.08);
+
+    --glass-border:
+        rgba(255,255,255,0.12);
+
+    --text-primary: #ffffff;
+
+    --text-secondary:
+        rgba(255,255,255,0.75);
+
+    /* ============================================
+       GRADIENTS
+    ============================================ */
+
+    --primary-gradient:
+        linear-gradient(
+            135deg,
+            #002B5B,
+            #D6B45A,
+            #6D3FF2
+        );
+
+    --hero-gradient:
+        radial-gradient(
+            circle at top left,
+            rgba(0,43,91,0.36),
+            transparent 40%
+        );
+
+    /* ============================================
+       SHADOWS
+    ============================================ */
+
+    --shadow-soft:
+        0 0 30px rgba(10,77,143,0.24);
+
+    --shadow-strong:
+        0 0 60px rgba(214,180,90,0.28);
+
+    /* ============================================
+       BORDERS
+    ============================================ */
+
+    --border-radius-sm: 8px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 14px;
+
+    /* ============================================
+       SPACING
+    ============================================ */
+
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 32px;
+    --spacing-xl: 64px;
+
+    /* ============================================
+       TRANSITIONS
+    ============================================ */
+
+    --transition-fast: 0.2s ease;
+
+    --transition-normal: 0.4s ease;
+
+    --transition-slow: 0.7s ease;
+
+    /* ============================================
+       TYPOGRAPHY
+    ============================================ */
+
+    --font-primary:
+        'Segoe UI',
+        sans-serif;
+
+    --font-size-title: 3rem;
+
+    --font-size-subtitle: 1.5rem;
+
+    --font-size-body: 1rem;
+
+}
+
+body {
+
+    background:
+        var(--dark-bg);
+
+    color:
+        var(--text-primary);
+
+    font-family:
+        var(--font-primary);
+
+    overflow-x: hidden;
+}

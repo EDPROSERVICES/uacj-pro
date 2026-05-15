@@ -1,0 +1,28 @@
+:root {
+  --uacj-navy: #002b5b;
+  --uacj-navy-bright: #0a4d8f;
+  --uacj-navy-soft: #0f2747;
+  --uacj-black: #05070c;
+  --uacj-black-elevated: #0b0f18;
+  --uacj-gold: #d6b45a;
+  --uacj-gold-soft: #f3d27b;
+  --uacj-gold-deep: #a67c1e;
+  --uacj-purple: #7c3aed;
+  --uacj-purple-soft: #c084fc;
+  --uacj-purple-deep: #2e1065;
+  --uacj-red: var(--uacj-navy);
+  --uacj-red-deep: var(--uacj-purple-deep);
+  --uacj-crimson-black: var(--uacj-black);
+  --uacj-graphite: var(--uacj-black-elevated);
+  --uacj-soft-white: #f7f8fa;
+  --uacj-metal: #aab0ba;
+  --uacj-amber: var(--uacj-gold);
+  --uacj-cyan: #38bdf8;
+  --uacj-green: #43d9ad;
+  --uacj-danger: #ef6f8f;
+  --uacj-glass-border: rgba(255, 255, 255, 0.16);
+  --uacj-focus: var(--uacj-gold-soft);
+  --motion-fast: 180ms ease;
+  --motion-medium: 320ms ease;
+  --motion-slow: 720ms cubic-bezier(0.16, 1, 0.3, 1);
+}

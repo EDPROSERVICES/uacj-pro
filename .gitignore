@@ -1,0 +1,61 @@
+# UACJ Pro - Git ignore
+
+# Dependencias Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Variables, credenciales y llaves
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+# Archivos temporales y sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.log
+logs/
+.cache/
+
+# Salidas locales, respaldos y diagnosticos generados
+reports/
+backups/
+backup/
+snapshots/
+archive/
+*.bak
+*.old
+*.orig
+UACJ_PHASE4_*.json
+
+# Entornos locales
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Build / coverage
+dist/
+build/
+coverage/
+
+# VS Code: conservar settings si existe, ignorar caches locales
+.vscode/*
+!.vscode/settings.json
+
+# --- UACJ Pro publication hygiene (M02) ---
+.vite/
+.next/
+# --- End UACJ Pro publication hygiene (M02) ---

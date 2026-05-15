@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es" data-page="home">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UACJ Smart Campus abre la inscripcion estudiantil con validacion academica, pagos, materias, soporte y una ruta guiada del proceso.">
+  <title>Inicio estudiantil | UACJ Smart Campus</title>
+  <link rel="stylesheet" href="css/style.css?v=20260514m58">
+</head>
+<body>
+  <div class="app-loader" data-loader aria-label="Estado del sistema"><div class="loader-orbit"></div><span class="loader-line" aria-hidden="true"></span></div>
+
+  <canvas class="particle-canvas" data-particles></canvas>
+
+  <header class="topbar marketing-topbar" data-nav>
+    <a class="brand" href="index.html" aria-label="Inicio UACJ Smart Campus">
+      <span class="brand-mark">U</span>
+      <span>
+        <strong>UACJ Smart Campus</strong>
+        <small>UACJ Smart Campus</small>
+      </span>
+    </a>
+    <button class="icon-button mobile-menu-button" type="button" data-menu-toggle aria-label="Mostrar navegacion">
+      <i data-lucide="menu"></i>
+    </button>
+    <nav class="topnav" data-menu>
+      <a href="#inicio">Inicio</a>
+      <a href="#ruta">Ruta</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema">
+        <i data-lucide="sun"></i>
+        <span>Tema</span>
+      </button>
+      <a class="topnav-action" href="enrollment.html">
+        <i data-lucide="clipboard-check"></i>
+        Probar inscripcion
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero hero-student-entry">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="student-entry-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Inicio de sesion estudiantil</span>
+          <h1>UACJ Smart Campus</h1>
+          <p class="hero-lede">Inicia sesion para revisar materias, pagos, avisos y soporte antes de confirmar tu inscripcion.</p>
+          <div class="trust-row">
+            <span>Cupos en vivo</span>
+            <span>Horarios compatibles</span>
+            <span>Adeudos visibles</span>
+          </div>
+        </div>
+
+        <form class="auth-panel form reveal" data-login-form>
+          <span class="eyebrow">Portal del alumno</span>
+          <h2>Acceso estudiantil</h2>
+          <p data-login-status>Usa tu matricula, correo institucional o telefono registrado para entrar al portal.</p>
+          <input type="hidden" name="role" value="student">
+          <div class="field">
+            <label for="email">Correo institucional, matricula o telefono</label>
+            <input id="email" name="email" type="text" inputmode="text" autocomplete="username" placeholder="2026001, alumno@uacj.mx o 6561234567" required>
+          </div>
+          <div class="field">
+            <label for="password">Contrasena</label>
+            <input id="password" name="password" type="password" placeholder="********" required>
+          </div>
+          <button class="button button-primary button-large button-login" type="submit">
+            <i data-lucide="scan-face"></i>
+            Entrar como alumno
+          </button>
+          <a class="text-link" href="enrollment.html">Continuar a inscripcion guiada <i data-lucide="arrow-right"></i></a>
+        </form>
+
+        <div class="entry-support-grid reveal" aria-label="Atajos rapidos para inscripcion y soporte">
+          <a id="ruta" class="entry-card cinematic-ribbon" href="enrollment.html">
+            <i data-lucide="play"></i>
+            <span class="eyebrow">Ruta guiada</span>
+            <h2>Probar flujo guiado</h2>
+            <p>Revisa seleccion de materias, compatibilidad de horario, adeudos y confirmacion final con una ruta clara.</p>
+          </a>
+          <a class="entry-card cinematic-ribbon" href="login.html?returnTo=support.html">
+            <i data-lucide="circle-help"></i>
+            <span class="eyebrow">Acceso seguro</span>
+            <h2>Centro de ayuda autenticado</h2>
+            <p>Inicia sesion para consultar respuestas contextualizadas sobre pagos, cupos, tareas y errores de inscripcion.</p>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Sistema renovado</span>
+        <h2>Menos incertidumbre en cada paso de la inscripcion.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <i data-lucide="calendar-check"></i>
+          <h3>Inscripcion guiada</h3>
+          <p>El alumno ve materias recomendadas, cupos disponibles, modalidad, riesgo y compatibilidad antes de confirmar.</p>
+        </article>
+        <article class="feature-card reveal">
+          <i data-lucide="clock-3"></i>
+          <h3>Conflictos de horario</h3>
+          <p>El sistema anticipa choques entre clases y sugiere revisar grupos alternos antes de cerrar la carga.</p>
+        </article>
+        <article class="feature-card reveal">
+          <i data-lucide="wallet"></i>
+          <h3>Adeudos y pagos</h3>
+          <p>Las restricciones financieras aparecen antes de la ventana de inscripcion para evitar bloqueos de ultimo minuto.</p>
+        </article>
+        <article class="feature-card reveal">
+          <i data-lucide="bell-ring"></i>
+          <h3>Avisos accionables</h3>
+          <p>La bandeja concentra pagos, cupos, mensajes academicos y recordatorios para decidir con contexto.</p>
+        </article>
+        <article class="feature-card reveal">
+          <i data-lucide="route"></i>
+          <h3>Ruta academica clara</h3>
+          <p>El mapa curricular muestra prerequisitos, avance y materias clave para elegir sin perder continuidad.</p>
+        </article>
+        <article class="feature-card reveal">
+          <i data-lucide="shield-check"></i>
+          <h3>Validacion anticipada</h3>
+          <p>El portal revisa bloqueos, cupos y condiciones antes de confirmar para reducir correcciones posteriores.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section split-section">
+      <div class="glass-panel reveal">
+        <span class="eyebrow">Asistente academico</span>
+        <h2>La decision de inscribir se apoya en datos visibles.</h2>
+        <p>El portal cruza avance academico, disponibilidad, pagos, modalidad y carga semanal para entregar una ruta de inscripcion mas clara para cada alumno.</p>
+        <a class="text-link" href="dashboard-student.html" data-auth-link>Ver panel del alumno <i data-lucide="arrow-right"></i></a>
+      </div>
+      <div class="ai-feed reveal">
+        <article>
+          <span>Ahora</span>
+          <strong>Sistemas Inteligentes mantiene cupo y no choca con tu horario actual.</strong>
+        </article>
+        <article>
+          <span>Pago</span>
+          <strong>Resuelve el adeudo pendiente antes de confirmar tu inscripcion.</strong>
+        </article>
+        <article>
+          <span>Revision</span>
+          <strong>Si una materia requiere revision, el flujo envia la solicitud a control escolar.</strong>
+        </article>
+        <article>
+          <span>Tareas</span>
+          <strong>Las tareas pendientes se muestran junto a materias para priorizar antes de la ventana.</strong>
+        </article>
+        <article>
+          <span>Busqueda</span>
+          <strong>La busqueda global encuentra materias, pagos, avisos, tareas, soporte y acciones.</strong>
+        </article>
+        <article>
+          <span>Plan</span>
+          <strong>El plan sugerido cruza cupos, horarios, pagos, avance academico y avisos prioritarios.</strong>
+        </article>
+      </div>
+    </section>
+</main>
+
+  <footer class="footer">
+    <div>
+      <strong>UACJ Smart Campus</strong>
+      <p>Proyecto creado por Edson Martinez Salazar - ED Pro Services IT. WhatsApp: 657 2 76 68 13. Telegram: 656 8 27 89 63.</p>
+    </div>
+    <nav>
+      <a href="subjects.html">Materias</a>
+      <a href="curriculum.html">Mapa curricular</a>
+      <a href="payments.html">Pagos</a>
+      <a href="settings.html">Preferencias</a>
+    </nav>
+  </footer>
+
+  <script async src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" onload="window.CampusUI?.refreshIcons?.()"></script>
+  <script src="js/db-adapter.js?v=20260513p3"></script>
+  <script src="js/auth-service.js?v=20260513p3"></script>
+  <script src="js/campus-repository.js?v=20260513p3"></script>
+  <script src="js/fake-backend.js?v=20260514f"></script>
+  <script src="js/theme.js?v=20260513u"></script>
+  <script src="js/universe-background.js?v=20260513u"></script>
+  <script src="js/cinematic-ui.js?v=20260513u"></script>
+  <script src="js/cosmic-transitions.js?v=20260513u"></script>
+  <script src="js/animations.js?v=20260513u"></script>
+  <script src="js/faq.js?v=20260514c"></script>
+  <script src="js/login.js?v=20260514v12"></script>
+  <script src="js/app.js?v=20260514d"></script>
+  <script src="js/search.js?v=20260514b"></script>
+  <script src="js/quick-menu.js?v=20260514d"></script>
+  <script src="js/action-tooltips.js?v=20260514b"></script>
+  <script src="js/animation-orchestrator.js?v=20260514c"></script>
+  <script src="js/motion-presets.js?v=20260514m58"></script>
+  <script src="js/motion-controller.js?v=20260514v12"></script>
+  <script src="js/page-motion/index-motion.js?v=20260514v12"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,86 @@
+.hero-banner {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+}
+
+.hero-banner-container {
+
+    width: 100%;
+    max-width: 500px;
+
+    padding: 30px;
+
+    border-radius: 8px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    box-shadow:
+        0 0 40px rgba(10,77,143,0.22);
+
+    transition: all 0.4s ease;
+}
+
+.hero-banner-container:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 0 60px rgba(214,180,90,0.28);
+}
+
+.hero-banner-title {
+
+    color: white;
+
+    font-size: 2rem;
+
+    margin-bottom: 20px;
+}
+
+.hero-banner-description {
+
+    color: rgba(255,255,255,0.8);
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+.hero-banner-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 24px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: linear-gradient(
+        135deg,
+        #002B5B,
+        #D6B45A,
+        #6D3FF2
+    );
+
+    color: white;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.hero-banner-button:hover {
+
+    transform: scale(1.05);
+}

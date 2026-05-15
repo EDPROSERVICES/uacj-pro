@@ -1,0 +1,323 @@
+@media (max-width: 1180px) {
+  .feature-grid,
+  .kpi-grid,
+  .task-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-grid,
+  .student-entry-grid,
+  .split-section,
+  .auth-grid,
+  .dashboard-grid,
+  .admin-grid,
+  .settings-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-story {
+    min-height: 430px;
+  }
+
+  .entry-support-grid {
+    grid-column: 1;
+    grid-row: auto;
+    grid-template-columns: 1fr;
+    max-width: none;
+  }
+
+  .student-entry-grid .hero-copy,
+  .student-entry-grid .auth-panel {
+    grid-column: 1;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 920px) {
+  .mobile-menu-button {
+    display: inline-flex;
+  }
+
+  .topbar {
+    align-items: center;
+    border-radius: var(--radius-card);
+  }
+
+  .topnav {
+    position: fixed;
+    top: 4.8rem;
+    left: 1rem;
+    right: 1rem;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.8rem;
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-card);
+    background: var(--surface-strong);
+    box-shadow: var(--shadow-card);
+  }
+
+  body.menu-open .topnav {
+    display: flex;
+  }
+
+  .topnav a,
+  .topnav .button,
+  .topnav .topnav-action,
+  .topnav .theme-toggle {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .page-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 30;
+    width: min(86vw, 320px);
+    transform: translateX(-105%);
+    transition: transform 240ms ease;
+  }
+
+  body.sidebar-open .sidebar {
+    transform: translateX(0);
+  }
+
+  .dashboard-topbar {
+    left: 1rem;
+    right: 1rem;
+    border-radius: var(--radius-card);
+  }
+
+  .page-title {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .page-title > div {
+    width: 100%;
+    max-width: none;
+  }
+
+  .page-content {
+    padding-top: 5.5rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    min-height: auto;
+    padding-top: 7rem;
+  }
+
+  .hero-student-entry {
+    min-height: 100svh;
+    padding-top: 5.8rem;
+    padding-bottom: 6rem;
+  }
+
+  .student-entry-grid .hero-copy,
+  .student-entry-grid .auth-panel {
+    min-height: auto;
+  }
+
+  .student-entry-grid {
+    gap: 0.75rem;
+  }
+
+  .hero-lede {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .auth-panel {
+    padding: 1rem;
+  }
+
+  .entry-card {
+    min-height: auto;
+    padding: 1rem;
+  }
+
+  .entry-card h2 {
+    font-size: 1.25rem;
+  }
+
+  .mobile-home-launcher {
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 65;
+    display: inline-grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 3.15rem;
+    padding: 0.55rem 0.8rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    color: #fff7f7;
+    background:
+      linear-gradient(135deg, rgba(5, 7, 12, 0.96), rgba(127, 29, 29, 0.9));
+    box-shadow: 0 18px 40px rgba(5, 7, 12, 0.34), 0 0 0 5px rgba(185, 28, 28, 0.08);
+    font-weight: 900;
+  }
+
+  .mobile-home-orbit {
+    position: absolute;
+    inset: -0.35rem;
+    border: 1px solid rgba(214, 180, 90, 0.28);
+    border-radius: inherit;
+    pointer-events: none;
+    animation: pulseRing 2.6s ease-in-out infinite;
+  }
+
+  h1 {
+    font-size: clamp(2.6rem, 14vw, 4.2rem);
+  }
+
+  h2 {
+    font-size: clamp(1.8rem, 9vw, 3rem);
+  }
+
+  .hero-console {
+    min-height: auto;
+  }
+
+  .feature-grid,
+  .preview-grid,
+  .kpi-grid,
+  .subject-grid,
+  .task-grid,
+  .settings-grid,
+  .metric-strip,
+  .donut-wrap,
+  .profile-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    flex-direction: column;
+  }
+
+  .footer nav {
+    flex-wrap: wrap;
+  }
+
+  .page-main {
+    padding: 0.75rem;
+  }
+
+  .page-content {
+    gap: 0.85rem;
+    padding-top: 8.6rem;
+  }
+
+  .dashboard-topbar {
+    min-height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+  }
+
+  .dashboard-topbar > .chip {
+    justify-self: center;
+    max-width: 100%;
+  }
+
+  .dashboard-topbar .topbar-actions {
+    justify-self: end;
+  }
+
+  .dashboard-topbar .theme-toggle span {
+    display: none;
+  }
+
+  .dashboard-topbar .theme-toggle {
+    width: 2.75rem;
+    padding-inline: 0;
+  }
+
+  .wizard-actions .button,
+  .form-actions .button {
+    width: 100%;
+  }
+
+  .toggle-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .toggle-row .segmented {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    overflow: visible;
+  }
+
+  .toggle-row .segmented button {
+    min-width: 0;
+    padding-inline: 0.35rem;
+    font-size: 0.84rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar,
+  .dashboard-topbar {
+    width: calc(100% - 1rem);
+    left: 0.5rem;
+    right: 0.5rem;
+    transform: none;
+  }
+
+  .brand small {
+    display: none;
+  }
+
+  .brand strong {
+    font-size: 0.95rem;
+  }
+
+  .dashboard-topbar > .chip {
+    display: none;
+  }
+
+  .hero {
+    padding-inline: 0.85rem;
+  }
+
+  .hero-student-entry .trust-row {
+    display: none;
+  }
+
+  .mobile-quick-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-quick-grid a {
+    min-height: 4rem;
+    grid-template-columns: auto 1fr;
+    place-items: center start;
+    text-align: left;
+  }
+
+  .section {
+    padding-inline: 0.85rem;
+  }
+
+  .metric-strip article,
+  .feature-card,
+  .preview-card,
+  .content-panel,
+  .chart-card,
+  .impact-card,
+  .case-card,
+  .doc-card {
+    padding: 0.9rem;
+  }
+}

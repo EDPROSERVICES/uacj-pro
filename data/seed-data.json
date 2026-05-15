@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "project": "UACJ Smart Campus",
+  "student": {
+    "id": "2026001",
+    "name": "Edson Martinez",
+    "career": "Ingenieria en Software",
+    "semester": "6to semestre"
+  },
+  "uxKpis": [
+    { "metric": "Tiempo de inscripcion", "before": "25-40 min", "after": "5-10 min", "improvement": "70%" },
+    { "metric": "Errores por usuario", "before": "3-5", "after": "0-1", "improvement": "80%" },
+    { "metric": "Intentos fallidos", "before": "2-4", "after": "0-1", "improvement": "75%" },
+    { "metric": "Abandono del proceso", "before": "30%", "after": "5%", "improvement": "83%" }
+  ],
+  "ihcPrinciples": [
+    "Reduccion de carga cognitiva",
+    "Visibilidad del estado",
+    "Prevencion de errores",
+    "Feedback en tiempo real",
+    "Consistencia y estandares",
+    "Recuperacion de errores",
+    "Accesibilidad"
+  ],
+  "deployment": {
+    "type": "static",
+    "compatibleWith": ["GitHub Pages", "Netlify", "hosting estatico equivalente"]
+  }
+}

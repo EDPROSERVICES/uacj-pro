@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es" data-page="notifications">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avisos | UACJ Smart Campus</title>
+  <link rel="stylesheet" href="css/style.css?v=20260514m58">
+</head>
+<body>
+  <div class="app-loader" data-loader aria-label="Estado del sistema"><div class="loader-orbit"></div><span class="loader-line" aria-hidden="true"></span></div>
+  <canvas class="particle-canvas" data-particles></canvas>
+  <div class="page-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">U</span><span><strong>Smart Campus</strong><small>Centro de avisos</small></span></a>
+      <nav class="side-nav">
+        <a href="dashboard-student.html" data-nav-link="student"><i data-lucide="layout-dashboard"></i> Inicio</a>
+        <a href="subjects.html" data-nav-link="subjects"><i data-lucide="book-open"></i> Materias</a>
+        <a href="curriculum.html" data-nav-link="curriculum"><i data-lucide="network"></i> Mapa curricular</a>
+        <a href="enrollment.html" data-nav-link="enrollment"><i data-lucide="clipboard-check"></i> Inscripcion</a>
+        <a href="calendar.html" data-nav-link="calendar"><i data-lucide="calendar-days"></i> Calendario</a>
+        <a href="notifications.html" data-nav-link="notifications"><i data-lucide="bell"></i> Avisos</a>
+        <a href="payments.html" data-nav-link="payments"><i data-lucide="credit-card"></i> Pagos</a>
+        <a href="settings.html" data-nav-link="settings"><i data-lucide="settings"></i> Ajustes</a>
+        <a href="support.html" data-nav-link="support" class="support-link"><i data-lucide="circle-help"></i> Soporte</a>
+      </nav>
+    </aside>
+    <main class="page-main">
+      <header class="dashboard-topbar">
+        <button class="icon-button" type="button" data-sidebar-toggle aria-label="Mostrar menu"><i data-lucide="menu"></i></button>
+        <button class="icon-button search-trigger" type="button" data-global-search-open aria-label="Mostrar busqueda global"><i data-lucide="search"></i><span class="sr-only">Buscar</span></button>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema"><i data-lucide="sun"></i><span>Tema</span></button>
+      </header>
+      <section class="page-content">
+        <div class="page-title reveal"><div><span class="eyebrow">Comunicacion universitaria</span><h1>Avisos</h1><p>Alertas academicas, pagos, cupos y mensajes del asesor en una sola bandeja.</p></div><button class="button button-primary" type="button" data-mark-all-read><i data-lucide="check-check"></i> Marcar leidos</button></div>
+        <section class="content-panel notification-task-panel reveal" data-notification-task-panel>
+          <div class="panel-header">
+            <div>
+              <span class="eyebrow">Tareas y avisos accionables</span>
+              <h2>Seguimiento inmediato</h2>
+              <p>Marca avances academicos sin salir de la bandeja y conserva el estado despues de refrescar.</p>
+            </div>
+            <span class="chip warning">Prioridad dinamica</span>
+          </div>
+          <div class="notification-task-grid" data-notification-task-list></div>
+        </section>
+        <section class="content-panel reveal">
+          <div class="panel-header">
+            <h2>Bandeja de avisos</h2>
+            <div class="segmented" data-notification-filters aria-label="Filtrar avisos por tipo"></div>
+          </div>
+          <div class="signal-list" data-notifications-list></div>
+        </section>
+        <section class="content-panel faq-section reveal" data-faq-module data-faq-context="notifications"></section>
+      </section>
+    </main>
+  </div>
+  <script async src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" onload="window.CampusUI?.refreshIcons?.()"></script>
+  <script src="js/db-adapter.js?v=20260513p3"></script>
+  <script src="js/auth-service.js?v=20260513p3"></script>
+  <script src="js/campus-repository.js?v=20260513p3"></script>
+  <script src="js/fake-backend.js?v=20260514f"></script><script src="js/theme.js?v=20260512b"></script><script src="js/universe-background.js?v=20260513u"></script>
+  <script src="js/cinematic-ui.js?v=20260513c"></script><script src="js/notifications.js?v=20260514m58"></script><script src="js/cosmic-transitions.js?v=20260513u"></script>
+  <script src="js/animations.js?v=20260512b"></script><script src="js/faq.js?v=20260514c"></script><script src="js/app.js?v=20260514d"></script>
+  <script src="js/search.js?v=20260514b"></script>
+  <script src="js/quick-menu.js?v=20260514d"></script>
+  <script src="js/action-tooltips.js?v=20260514b"></script>
+  <script src="js/animation-orchestrator.js?v=20260514c"></script>
+  <script src="js/motion-presets.js?v=20260514m58"></script>
+  <script src="js/motion-controller.js?v=20260514v12"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+

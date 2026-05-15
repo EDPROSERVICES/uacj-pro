@@ -1,0 +1,29 @@
+{
+    "theme": "uacj-cinematic-academic-system",
+
+    "colors": {
+
+        "primary": "#002B5B",
+        "secondary": "#05070C",
+        "accent": "#D6B45A",
+        "background": "#05070C",
+        "purple": "#7C3AED",
+        "violet": "#C084FC"
+    },
+
+    "ui": {
+
+        "glassmorphism": true,
+        "darkMode": true,
+        "cinematic": true,
+        "institutional": true,
+        "responsive": true
+    },
+
+    "animations": {
+
+        "enabled": true,
+        "smoothTransitions": true,
+        "motionEffects": true
+    }
+}

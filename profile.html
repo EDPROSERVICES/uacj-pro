@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es" data-page="profile">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil integrado | UACJ Smart Campus</title>
+  <link rel="stylesheet" href="css/style.css?v=20260514m58">
+</head>
+<body>
+  <div class="app-loader" data-loader aria-label="Estado del sistema"><div class="loader-orbit"></div><span class="loader-line" aria-hidden="true"></span></div>
+  <canvas class="particle-canvas" data-particles></canvas>
+  <div class="page-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">U</span><span><strong>Smart Campus</strong><small>Perfil integrado</small></span></a>
+      <nav class="side-nav">
+        <a href="dashboard-student.html" data-nav-link="student"><i data-lucide="layout-dashboard"></i> Inicio</a>
+        <a href="subjects.html" data-nav-link="subjects"><i data-lucide="book-open"></i> Materias</a>
+        <a href="curriculum.html" data-nav-link="curriculum"><i data-lucide="network"></i> Mapa curricular</a>
+        <a href="enrollment.html" data-nav-link="enrollment"><i data-lucide="clipboard-check"></i> Inscripcion</a>
+        <a href="calendar.html" data-nav-link="calendar"><i data-lucide="calendar-days"></i> Calendario</a>
+        <a href="notifications.html" data-nav-link="notifications"><i data-lucide="bell"></i> Avisos</a>
+        <a href="payments.html" data-nav-link="payments"><i data-lucide="credit-card"></i> Pagos</a>
+        <a href="settings.html" data-nav-link="settings"><i data-lucide="settings"></i> Ajustes</a>
+        <a href="support.html" data-nav-link="support" class="support-link"><i data-lucide="circle-help"></i> Soporte</a>
+      </nav>
+    </aside>
+    <main class="page-main">
+      <header class="dashboard-topbar">
+        <button class="icon-button" type="button" data-sidebar-toggle aria-label="Mostrar menu"><i data-lucide="menu"></i></button>
+        <span class="chip success">Alumno verificado</span>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema"><i data-lucide="sun"></i><span>Tema</span></button>
+      </header>
+      <section class="page-content">
+        <article class="content-panel profile-hero reveal">
+          <div class="avatar">EM</div>
+          <div><span class="eyebrow">Identidad academica</span><h1>Bienvenida Doctora Vianey Cruz</h1><p>El perfil academico ya vive en Inicio para evitar una seccion separada redundante.</p></div>
+          <a class="button button-primary" href="dashboard-student.html"><i data-lucide="layout-dashboard"></i> Volver a Inicio</a>
+        </article>
+        <section class="settings-grid">
+          <article class="content-panel reveal"><h2>Perfil academico</h2><div class="timeline"><div class="timeline-item"><span class="timeline-dot"></span><div><strong>Promedio 9.3</strong><p>Buen desempeno en IA e interaccion humano-computadora.</p></div></div><div class="timeline-item"><span class="timeline-dot"></span><div><strong>246 creditos</strong><p>72% de avance con ruta sugerida para egreso.</p></div></div></div></article>
+          <article class="chart-card reveal"><div class="panel-header"><h2>Avance</h2><span class="chip success">72%</span></div><canvas class="chart-canvas" data-chart="donut" data-value="0.72"></canvas></article>
+        </section>
+      </section>
+    </main>
+  </div>
+  <script async src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" onload="window.CampusUI?.refreshIcons?.()"></script>
+  <script src="js/db-adapter.js?v=20260513p3"></script>
+  <script src="js/auth-service.js?v=20260513p3"></script>
+  <script src="js/campus-repository.js?v=20260513p3"></script>
+  <script src="js/fake-backend.js?v=20260514f"></script><script src="js/theme.js?v=20260512b"></script><script src="js/universe-background.js?v=20260513u"></script>
+  <script src="js/cinematic-ui.js?v=20260513c"></script><script src="js/charts.js?v=20260514b"></script><script src="js/cosmic-transitions.js?v=20260513u"></script>
+  <script src="js/animations.js?v=20260512b"></script><script src="js/app.js?v=20260514d"></script>
+  <script src="js/search.js?v=20260514b"></script>
+  <script src="js/quick-menu.js?v=20260514d"></script>
+  <script src="js/action-tooltips.js?v=20260514b"></script>
+  <script src="js/animation-orchestrator.js?v=20260514c"></script>
+  <script src="js/motion-presets.js?v=20260514m58"></script>
+  <script src="js/motion-controller.js?v=20260514v12"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+

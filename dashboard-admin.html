@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es" data-page="admin">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administracion | UACJ Smart Campus</title>
+  <link rel="stylesheet" href="css/style.css?v=20260514m58">
+</head>
+<body>
+  <div class="app-loader" data-loader aria-label="Estado del sistema"><div class="loader-orbit"></div><span class="loader-line" aria-hidden="true"></span></div>
+  <canvas class="particle-canvas" data-particles></canvas>
+  <div class="page-shell">
+    <aside class="sidebar">
+      <a class="brand" href="index.html"><span class="brand-mark">U</span><span><strong>Smart Campus</strong><small>Control escolar</small></span></a>
+      <nav class="side-nav">
+        <a href="dashboard-student.html" data-nav-link="student"><i data-lucide="layout-dashboard"></i> Inicio</a>
+        <a href="subjects.html" data-nav-link="subjects"><i data-lucide="book-open"></i> Materias</a>
+        <a href="curriculum.html" data-nav-link="curriculum"><i data-lucide="network"></i> Mapa curricular</a>
+        <a href="enrollment.html" data-nav-link="enrollment"><i data-lucide="clipboard-check"></i> Inscripcion</a>
+        <a href="calendar.html" data-nav-link="calendar"><i data-lucide="calendar-days"></i> Calendario</a>
+        <a href="notifications.html" data-nav-link="notifications"><i data-lucide="bell"></i> Avisos</a>
+        <a href="payments.html" data-nav-link="payments"><i data-lucide="credit-card"></i> Pagos</a>
+        <a href="settings.html" data-nav-link="settings"><i data-lucide="settings"></i> Ajustes</a>
+        <a href="support.html" data-nav-link="support" class="support-link"><i data-lucide="circle-help"></i> Soporte</a>
+      </nav>
+      <div class="side-footer"><span class="chip warning">Alta demanda</span><p>El sistema predice mayor carga de soporte durante 36 horas.</p></div>
+    </aside>
+
+    <main class="page-main">
+      <header class="dashboard-topbar">
+        <button class="icon-button" type="button" data-sidebar-toggle aria-label="Mostrar menu"><i data-lucide="menu"></i></button>
+        <button class="icon-button search-trigger" type="button" data-global-search-open aria-label="Mostrar busqueda global"><i data-lucide="search"></i><span class="sr-only">Buscar</span></button>
+        <div class="topbar-actions">
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema"><i data-lucide="sun"></i><span>Tema</span></button>
+          <button class="button button-ghost" type="button" data-logout-session><i data-lucide="log-out"></i> Salir</button>
+        </div>
+      </header>
+
+      <section class="page-content">
+        <div class="page-title reveal">
+          <div>
+            <span class="eyebrow">Control de inscripciones</span>
+            <h1>Operacion en vivo.</h1>
+            <p>Demanda, cupos, retencion, casos abiertos y pagos que pueden afectar la inscripcion.</p>
+          </div>
+          <span class="chip success">Inscripcion activa <strong data-live-enrollment>86%</strong></span>
+        </div>
+
+        <section class="admin-grid">
+          <article class="chart-card reveal">
+            <div class="panel-header"><h2>Ritmo de inscripcion</h2><span class="chip success">+14% hoy</span></div>
+            <canvas class="chart-canvas" data-chart="retention"></canvas>
+          </article>
+          <article class="chart-card reveal">
+            <div class="panel-header"><h2>Salud por instituto</h2><span class="chip">6 institutos</span></div>
+            <canvas class="chart-canvas" data-chart="bar"></canvas>
+          </article>
+          <article class="assistant-card reveal">
+            <div class="panel-header"><h2>Insight operativo</h2><i data-lucide="brain-circuit"></i></div>
+            <div class="message"><strong>Alerta de capacidad</strong><p>Habilitar 42 lugares en Estructuras de Datos y enviar avisos de pago a alumnos con bloqueo pendiente.</p></div>
+          </article>
+          <article class="timeline-card reveal">
+            <div class="panel-header"><h2>Linea operativa</h2><span class="chip warning">Prioridad</span></div>
+            <div class="timeline">
+              <div class="timeline-item"><span class="timeline-dot"></span><div><strong>Fila de asesoria ordenada</strong><p>116 conflictos de horario priorizados por urgencia.</p></div></div>
+              <div class="timeline-item"><span class="timeline-dot"></span><div><strong>Campana de pagos activa</strong><p>Recordatorios programados para 4 cohortes.</p></div></div>
+              <div class="timeline-item"><span class="timeline-dot"></span><div><strong>Vigilancia de cupos</strong><p>5 materias de alta demanda requieren revision manual.</p></div></div>
+            </div>
+          </article>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script async src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" onload="window.CampusUI?.refreshIcons?.()"></script>
+  <script src="js/db-adapter.js?v=20260513p3"></script>
+  <script src="js/auth-service.js?v=20260513p3"></script>
+  <script src="js/campus-repository.js?v=20260513p3"></script>
+  <script src="js/fake-backend.js?v=20260514f"></script>
+  <script src="js/theme.js?v=20260512b"></script>
+  <script src="js/universe-background.js?v=20260513u"></script>
+  <script src="js/cinematic-ui.js?v=20260513c"></script>
+  <script src="js/charts.js?v=20260514b"></script>
+  <script src="js/dashboard.js?v=20260512b"></script>
+  <script src="js/cosmic-transitions.js?v=20260513u"></script>
+  <script src="js/animations.js?v=20260512b"></script>
+  <script src="js/app.js?v=20260514d"></script>
+  <script src="js/search.js?v=20260514b"></script>
+  <script src="js/quick-menu.js?v=20260514d"></script>
+  <script src="js/action-tooltips.js?v=20260514b"></script>
+  <script src="js/animation-orchestrator.js?v=20260514c"></script>
+  <script src="js/motion-presets.js?v=20260514m58"></script>
+  <script src="js/motion-controller.js?v=20260514v12"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
