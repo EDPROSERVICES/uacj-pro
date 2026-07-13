@@ -39,7 +39,7 @@
   }
 
   function navigationLabel() {
-    return document.body?.classList.contains("sidebar-open") ? "Ocultar menu" : "Menu del alumno";
+    return document.body?.classList.contains("sidebar-open") ? "Ocultar menú" : "Menú del alumno";
   }
 
   function hasSession() {
@@ -60,8 +60,8 @@
       </button>
       <div class="quick-menu-panel" data-quick-menu-panel hidden>
         <button type="button" data-global-search-open><i data-lucide="search"></i><span>Buscar</span></button>
-        <a href="login.html" data-quick-login><i data-lucide="log-in"></i><span>Iniciar sesion</span></a>
-        <button type="button" data-quick-logout hidden><i data-lucide="log-out"></i><span>Cerrar sesion</span></button>
+        <a href="login.html" data-quick-login><i data-lucide="log-in"></i><span>Iniciar sesión</span></a>
+        <button type="button" data-quick-logout hidden><i data-lucide="log-out"></i><span>Cerrar sesión</span></button>
         <button type="button" data-quick-theme><i data-lucide="sun-moon"></i><span>${themeLabel()}</span></button>
         <button type="button" data-view-mode-toggle><i data-lucide="smartphone"></i><span>${viewLabel()}</span></button>
         ${hasSidebar ? `<button class="quick-mobile-nav" type="button" data-mobile-nav-toggle><i data-lucide="panel-left-open"></i><span>${navigationLabel()}</span></button>` : ""}
@@ -86,7 +86,7 @@
       link.hidden = false;
       link.setAttribute("href", activeSession ? "dashboard-student.html" : "login.html");
       const label = link.querySelector("span");
-      if (label) label.textContent = activeSession ? "Panel del alumno" : "Iniciar sesion";
+      if (label) label.textContent = activeSession ? "Panel del alumno" : "Iniciar sesión";
     });
     document.querySelectorAll("[data-quick-logout]").forEach((button) => {
       button.hidden = !hasSession();
@@ -142,7 +142,7 @@
       if (event.target.closest("[data-quick-logout]")) {
         window.CampusAPI?.logout?.();
         refreshLabels();
-        window.CampusUI?.toast?.("Sesion cerrada.");
+        window.CampusUI?.toast?.("Sesión cerrada.");
         closeMenus();
         window.setTimeout(() => {
           window.location.href = "login.html";
@@ -155,7 +155,7 @@
         const isOpen = document.body.classList.contains("sidebar-open");
         document.querySelector("[data-sidebar-toggle]")?.setAttribute("aria-expanded", String(isOpen));
         refreshLabels();
-        window.CampusUI?.toast?.(isOpen ? "Menu del alumno abierto." : "Menu del alumno oculto.");
+        window.CampusUI?.toast?.(isOpen ? "Menú del alumno abierto." : "Menú del alumno oculto.");
         closeMenus();
         return;
       }

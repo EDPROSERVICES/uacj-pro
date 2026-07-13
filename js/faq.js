@@ -1,44 +1,44 @@
 (function () {
   const contextDefaults = {
-    enrollment: "Inscripcion",
+    enrollment: "Inscripción",
     subjects: "Materias",
     payments: "Pagos",
     notifications: "Avisos",
-    settings: "Configuracion",
+    settings: "Configuración",
     calendar: "Calendario",
-    curriculum: "Avance academico",
-    student: "Avance academico",
+    curriculum: "Avance académico",
+    student: "Avance académico",
     support: "Soporte"
   };
 
   const contextMeta = {
     enrollment: {
-      title: "Preguntas frecuentes de inscripcion",
-      description: "Respuestas concretas sobre seleccion, validacion, confirmacion y bloqueos dentro del flujo de inscripcion."
+      title: "Preguntas frecuentes de inscripción",
+      description: "Respuestas concretas sobre selección, validación, confirmación y bloqueos dentro del flujo de inscripción."
     },
     subjects: {
       title: "Preguntas frecuentes de materias",
-      description: "Dudas rapidas sobre cupos, docentes, tareas, horarios y avance de materias activas."
+      description: "Dudas rápidas sobre cupos, docentes, tareas, horarios y avance de materias activas."
     },
     payments: {
       title: "Preguntas frecuentes de pagos",
-      description: "Guia breve para revisar adeudos, liberar pagos y evitar bloqueos antes de inscribirte."
+      description: "Guía breve para revisar adeudos, liberar pagos y evitar bloqueos antes de inscribirte."
     },
     notifications: {
       title: "Preguntas frecuentes de avisos",
-      description: "Como leer, priorizar y cerrar mensajes academicos, pagos, cupos y recordatorios."
+      description: "Cómo leer, priorizar y cerrar mensajes académicos, pagos, cupos y recordatorios."
     },
     settings: {
-      title: "Preguntas frecuentes de configuracion",
-      description: "Ajustes del portal, tema, movimiento, accesibilidad y restauracion local del prototipo."
+      title: "Preguntas frecuentes de configuración",
+      description: "Ajustes del portal, tema, movimiento, accesibilidad y restauración local del prototipo."
     },
     calendar: {
       title: "Preguntas frecuentes de calendario",
-      description: "Fechas criticas, sincronizacion, recordatorios y dias inhabiles para no perder tu ventana academica."
+      description: "Fechas críticas, sincronización, recordatorios y días inhábiles para no perder tu ventana académica."
     },
     curriculum: {
       title: "Preguntas frecuentes de mapa curricular",
-      description: "Lectura del avance academico, materias desbloqueadas y recomendaciones por trayectoria."
+      description: "Lectura del avance académico, materias desbloqueadas y recomendaciones por trayectoria."
     },
     student: {
       title: "Preguntas frecuentes de inicio",
@@ -52,229 +52,229 @@
 
   const faqs = [
     {
-      category: "Inscripcion",
-      question: "Como inscribo una materia desde el prototipo?",
-      answer: "Entra a Inscripcion, revisa la tabla de materias recomendadas y usa Aplicar plan sugerido para seleccionar una ruta segura. Luego usa Validar seleccion y confirma cuando el asistente marque que no hay bloqueo critico."
+      category: "Inscripción",
+      question: "¿Cómo inscribo una materia desde el prototipo?",
+      answer: "Entra a Inscripción, revisa la tabla de materias recomendadas y usa Aplicar plan sugerido para seleccionar una ruta segura. Luego usa Validar selección y confirma cuando el asistente marque que no hay bloqueo crítico."
     },
     {
-      category: "Inscripcion",
-      question: "Que pasa si tengo choque de horario?",
-      answer: "La ruta de inscripcion revisa compatibilidad antes de confirmar. Si detecta choque, la materia queda como riesgo y el flujo recomienda ajustar grupo, modalidad u horario antes de cerrar la seleccion."
-    },
-    {
-      category: "Materias",
-      question: "Como se si una materia todavia tiene cupo?",
-      answer: "En Inscripcion la columna Cupos muestra disponibilidad por NRC. En Materias puedes revisar el estado de cada tarjeta para decidir si conviene inscribir de inmediato o esperar una alerta de cupo."
+      category: "Inscripción",
+      question: "¿Qué pasa si tengo choque de horario?",
+      answer: "La ruta de inscripción revisa compatibilidad antes de confirmar. Si detecta choque, la materia queda como riesgo y el flujo recomienda ajustar grupo, modalidad u horario antes de cerrar la selección."
     },
     {
       category: "Materias",
-      question: "Que significa una materia en revision?",
-      answer: "Revision indica que la materia requiere atencion antes de tomar una decision: puede estar ligada a avance academico, cupo, laboratorio o validacion del asesor. El prototipo la separa para evitar inscripciones impulsivas."
+      question: "¿Cómo sé si una materia todavía tiene cupo?",
+      answer: "En Inscripción la columna Cupos muestra disponibilidad por NRC. En Materias puedes revisar el estado de cada tarjeta para decidir si conviene inscribir de inmediato o esperar una alerta de cupo."
+    },
+    {
+      category: "Materias",
+      question: "¿Qué significa una materia en revisión?",
+      answer: "Revisión indica que la materia requiere atención antes de tomar una decisión: puede estar ligada a avance académico, cupo, laboratorio o validación del asesor. El prototipo la separa para evitar inscripciones impulsivas."
     },
     {
       category: "Pagos",
-      question: "Donde veo si un adeudo bloquea mi inscripcion?",
-      answer: "Abre Pagos. La cola muestra adeudos pendientes y recibos liberados; si hay un pago critico, tambien aparece como aviso para resolverlo antes de la ventana de inscripcion."
+      question: "¿Dónde veo si un adeudo bloquea mi inscripción?",
+      answer: "Abre Pagos. La cola muestra adeudos pendientes y recibos liberados; si hay un pago crítico, también aparece como aviso para resolverlo antes de la ventana de inscripción."
     },
     {
       category: "Pagos",
-      question: "Como libero un pago pendiente?",
-      answer: "En Pagos, usa la accion disponible sobre la fila pendiente. El estado se actualiza localmente y el sistema reduce el riesgo de bloqueo asociado a la inscripcion."
+      question: "¿Cómo libero un pago pendiente?",
+      answer: "En Pagos, usa la acción disponible sobre la fila pendiente. El estado se actualiza localmente y el sistema reduce el riesgo de bloqueo asociado a la inscripción."
     },
     {
-      category: "Avance academico",
-      question: "Como reviso mi avance academico?",
-      answer: "El panel del alumno muestra trayectoria, promedio y progreso. Tambien puedes abrir Mapa curricular para ver avance por bloques y materias que ayudan a planear el siguiente periodo."
+      category: "Avance académico",
+      question: "¿Cómo reviso mi avance académico?",
+      answer: "El panel del alumno muestra trayectoria, promedio y progreso. También puedes abrir Mapa curricular para ver avance por bloques y materias que ayudan a planear el siguiente período."
     },
     {
       category: "Profesores",
-      question: "Donde veo profesores y horarios recomendados?",
-      answer: "La vista Materias incluye docente, horario, creditos y estado. El modulo de Inscripcion cruza esos datos con cupo y compatibilidad para sugerir un plan mas estable."
+      question: "¿Dónde veo profesores y horarios recomendados?",
+      answer: "La vista Materias incluye docente, horario, créditos y estado. El módulo de Inscripción cruza esos datos con cupo y compatibilidad para sugerir un plan más estable."
     },
     {
       category: "Avisos",
-      question: "Donde encuentro avisos importantes?",
-      answer: "La pagina Avisos concentra pagos, cupos, mensajes academicos y recordatorios. Desde el panel del alumno tambien se muestra un resumen de avisos recientes con acceso directo a la bandeja."
+      question: "¿Dónde encuentro avisos importantes?",
+      answer: "La página Avisos concentra pagos, cupos, mensajes académicos y recordatorios. Desde el panel del alumno también se muestra un resumen de avisos recientes con acceso directo a la bandeja."
     },
     {
       category: "Calendario",
-      question: "Que fechas debo revisar antes de inscribirme?",
-      answer: "El calendario concentra validacion de matricula, fecha limite de pago, ventana de seleccion de materias y cierre de ajustes. Conviene resolver pagos antes de la ventana de seleccion."
+      question: "¿Qué fechas debo revisar antes de inscribirme?",
+      answer: "El calendario concentra validación de matrícula, fecha límite de pago, ventana de selección de materias y cierre de ajustes. Conviene resolver pagos antes de la ventana de selección."
     },
     {
       category: "Calendario",
-      question: "Como se sincroniza con Google Calendar?",
-      answer: "La pagina Calendario muestra un modulo de sincronizacion que prepara recordatorios, exportacion ICS y estado de Google Calendar. En el prototipo la conexion se simula localmente para validar la experiencia sin enviar datos externos."
+      question: "¿Cómo se sincroniza con Google Calendar?",
+      answer: "La página Calendario muestra un módulo de sincronización que prepara recordatorios, exportación ICS y estado de Google Calendar. En el prototipo la conexión se simula localmente para validar la experiencia sin enviar datos externos."
     },
     {
       category: "Calendario",
-      question: "Que hago con los dias inhabiles?",
-      answer: "Los dias inhabiles se muestran como tarjetas activas. Al seleccionarlas se dispara una animacion visual y se destaca la fecha para que el alumno recuerde mover pagos, tareas o ajustes antes del cierre."
+      question: "¿Qué hago con los días inhábiles?",
+      answer: "Los días inhábiles se muestran como tarjetas activas. Al seleccionarlas se dispara una animación visual y se destaca la fecha para que el alumno recuerde mover pagos, tareas o ajustes antes del cierre."
     },
     {
       category: "Materias",
-      question: "Como identifico tareas pendientes o no entregadas?",
-      answer: "En Materias, la seccion Tareas asignadas muestra materia, fecha, estado, prioridad y descripcion. Las tareas de alta prioridad o no entregadas se resaltan para atenderlas primero."
+      question: "¿Cómo identifico tareas pendientes o no entregadas?",
+      answer: "En Materias, la sección Tareas asignadas muestra materia, fecha, estado, prioridad y descripción. Las tareas de alta prioridad o no entregadas se resaltan para atenderlas primero."
     },
     {
-      category: "Configuracion",
-      question: "Como cambio entre modo oscuro y modo claro?",
-      answer: "Usa el boton Tema en la barra superior o abre Ajustes. La preferencia se guarda localmente para conservar el modo elegido al navegar por el prototipo."
+      category: "Configuración",
+      question: "¿Cómo cambio entre modo oscuro y modo claro?",
+      answer: "Usa el botón Tema en la barra superior o abre Ajustes. La preferencia se guarda localmente para conservar el modo elegido al navegar por el prototipo."
     },
     {
-      category: "Configuracion",
-      question: "Como reduzco animaciones o particulas?",
-      answer: "En Ajustes puedes apagar Animaciones o cambiar el Nivel de movimiento a Reducida o Minima. El sitio tambien respeta la preferencia del sistema operativo de reducir movimiento."
+      category: "Configuración",
+      question: "¿Cómo reduzco animaciones o partículas?",
+      answer: "En Ajustes puedes apagar Animaciones o cambiar el Nivel de movimiento a Reducida o Mínima. El sitio también respeta la preferencia del sistema operativo de reducir movimiento."
     },
     {
       category: "Soporte",
-      question: "Como restablezco el portal si cambie muchos datos?",
+      question: "¿Cómo restablezco el portal si cambié muchos datos?",
       answer: "En Ajustes usa Restaurar portal. El sistema reinicia materias seleccionadas, pagos, avisos y preferencias locales para volver al estado inicial."
     },
     {
       category: "Soporte",
-      question: "Cuando debo pedir ayuda desde el portal?",
-      answer: "Pide ayuda si un pago sigue marcado como pendiente, si una materia aparece bloqueada sin explicacion o si el calendario no coincide con tu ventana de inscripcion."
+      question: "¿Cuándo debo pedir ayuda desde el portal?",
+      answer: "Pide ayuda si un pago sigue marcado como pendiente, si una materia aparece bloqueada sin explicación o si el calendario no coincide con tu ventana de inscripción."
     },
     {
-      category: "Inscripcion",
-      question: "Que debo revisar antes de confirmar mi carga?",
+      category: "Inscripción",
+      question: "¿Qué debo revisar antes de confirmar mi carga?",
       answer: "Revisa cupos, horario, modalidad, adeudos y bloqueos. Si el resumen marca riesgo bajo y no hay choques, puedes confirmar con mayor seguridad."
     },
     {
-      category: "Inscripcion",
-      question: "Para que sirve validar seleccion?",
-      answer: "La validacion simula la revision que deberia hacer el sistema: NRC, cupos, horarios, pagos, bloqueos y recomendaciones antes de cerrar la inscripcion."
+      category: "Inscripción",
+      question: "¿Para qué sirve validar selección?",
+      answer: "La validación simula la revisión que debería hacer el sistema: NRC, cupos, horarios, pagos, bloqueos y recomendaciones antes de cerrar la inscripción."
     },
     {
-      category: "Inscripcion",
-      question: "Puedo aplicar un plan sugerido y despues cambiarlo?",
-      answer: "Si. El plan sugerido sirve como punto de partida. Puedes quitar materias, pedir revision o ajustar horarios antes de la confirmacion final."
-    },
-    {
-      category: "Materias",
-      question: "Como priorizo entre varias materias disponibles?",
-      answer: "Compara creditos, horario, docente, progreso y estado. El portal resalta materias activas, de laboratorio o en revision para evitar decisiones sin contexto."
+      category: "Inscripción",
+      question: "¿Puedo aplicar un plan sugerido y después cambiarlo?",
+      answer: "Sí. El plan sugerido sirve como punto de partida. Puedes quitar materias, pedir revisión o ajustar horarios antes de la confirmación final."
     },
     {
       category: "Materias",
-      question: "Que hago si una materia de laboratorio aparece activa?",
-      answer: "Confirma primero que el horario sea compatible y que no exista adeudo pendiente. Los laboratorios suelen tener cupos mas sensibles y conviene inscribir temprano."
+      question: "¿Cómo priorizo entre varias materias disponibles?",
+      answer: "Compara créditos, horario, docente, progreso y estado. El portal resalta materias activas, de laboratorio o en revisión para evitar decisiones sin contexto."
+    },
+    {
+      category: "Materias",
+      question: "¿Qué hago si una materia de laboratorio aparece activa?",
+      answer: "Confirma primero que el horario sea compatible y que no exista adeudo pendiente. Los laboratorios suelen tener cupos más sensibles y conviene inscribir temprano."
     },
     {
       category: "Pagos",
-      question: "Que pasa cuando todos mis pagos llegan al 100%?",
-      answer: "El modulo de pagos actualiza el avance, libera el bloqueo financiero y muestra una animacion de confirmacion para indicar que puedes continuar con la inscripcion."
+      question: "¿Qué pasa cuando todos mis pagos llegan al 100%?",
+      answer: "El módulo de pagos actualiza el avance, libera el bloqueo financiero y muestra una animación de confirmación para indicar que puedes continuar con la inscripción."
     },
     {
       category: "Pagos",
-      question: "Por que un pago pagado todavia aparece en la lista?",
+      question: "¿Por qué un pago pagado todavía aparece en la lista?",
       answer: "Se conserva para que puedas abrir el recibo y validar folio, fecha, concepto y estado. Los pagos pendientes quedan diferenciados con chips de advertencia."
     },
     {
       category: "Pagos",
-      question: "Como se refleja un pago en avisos?",
-      answer: "Cuando se libera el pago, el sistema puede crear un aviso de confirmacion para que la bandeja conserve evidencia del cambio de estado."
+      question: "¿Cómo se refleja un pago en avisos?",
+      answer: "Cuando se libera el pago, el sistema puede crear un aviso de confirmación para que la bandeja conserve evidencia del cambio de estado."
     },
     {
-      category: "Avance academico",
-      question: "Como interpreto el porcentaje de avance?",
-      answer: "El porcentaje resume creditos y materias aprobadas contra la ruta esperada. Sirve para decidir si conviene adelantar, regularizar o equilibrar la carga."
+      category: "Avance académico",
+      question: "¿Cómo interpreto el porcentaje de avance?",
+      answer: "El porcentaje resume créditos y materias aprobadas contra la ruta esperada. Sirve para decidir si conviene adelantar, regularizar o equilibrar la carga."
     },
     {
-      category: "Avance academico",
-      question: "Que significan las materias recomendadas en el mapa?",
-      answer: "Son materias que mantienen continuidad academica, tienen menos riesgo de bloqueo y ayudan a avanzar sin romper prerequisitos de semestres posteriores."
+      category: "Avance académico",
+      question: "¿Qué significan las materias recomendadas en el mapa?",
+      answer: "Son materias que mantienen continuidad académica, tienen menos riesgo de bloqueo y ayudan a avanzar sin romper prerrequisitos de semestres posteriores."
     },
     {
-      category: "Avance academico",
-      question: "Como afecta mi promedio a la planeacion?",
+      category: "Avance académico",
+      question: "¿Cómo afecta mi promedio a la planeación?",
       answer: "El promedio funciona como indicador de carga. Si baja o hay materias no entregadas, conviene elegir una ruta compatible con tiempos de estudio realistas."
     },
     {
-      category: "Avance academico",
-      question: "Por que se muestran creditos activos?",
-      answer: "Los creditos activos permiten medir la carga semanal y evitar inscripciones excesivas cuando tambien existen tareas, pagos o materias de laboratorio."
+      category: "Avance académico",
+      question: "¿Por qué se muestran créditos activos?",
+      answer: "Los créditos activos permiten medir la carga semanal y evitar inscripciones excesivas cuando también existen tareas, pagos o materias de laboratorio."
     },
     {
       category: "Avisos",
-      question: "Como decide el portal que aviso mostrar primero?",
-      answer: "Prioriza avisos que afectan la inscripcion: pagos pendientes, cupos liberados, mensajes del asesor y cambios cercanos a fechas criticas."
+      question: "¿Cómo decide el portal qué aviso mostrar primero?",
+      answer: "Prioriza avisos que afectan la inscripción: pagos pendientes, cupos liberados, mensajes del asesor y cambios cercanos a fechas críticas."
     },
     {
       category: "Avisos",
-      question: "Que cambia cuando marco avisos como leidos?",
-      answer: "El aviso deja de aparecer como urgente, pero permanece en la bandeja para consulta. Esto ayuda a separar lo atendido de lo que requiere accion."
+      question: "¿Qué cambia cuando marco avisos como leídos?",
+      answer: "El aviso deja de aparecer como urgente, pero permanece en la bandeja para consulta. Esto ayuda a separar lo atendido de lo que requiere acción."
     },
     {
       category: "Avisos",
-      question: "Puedo filtrar avisos por tipo?",
-      answer: "Si. Los filtros agrupan mensajes por inscripcion, pago, cupo, asesor o tema academico para encontrar rapido lo que puede afectar tu ruta."
+      question: "¿Puedo filtrar avisos por tipo?",
+      answer: "Sí. Los filtros agrupan mensajes por inscripción, pago, cupo, asesor o tema académico para encontrar rápido lo que puede afectar tu ruta."
     },
     {
       category: "Avisos",
-      question: "Que aviso debo atender antes de inscribirme?",
-      answer: "Atiende primero pagos, bloqueos de control escolar, cupos criticos y mensajes del asesor. Esos elementos pueden cambiar si puedes confirmar o no."
+      question: "¿Qué aviso debo atender antes de inscribirme?",
+      answer: "Atiende primero pagos, bloqueos de control escolar, cupos críticos y mensajes del asesor. Esos elementos pueden cambiar si puedes confirmar o no."
     },
     {
       category: "Calendario",
-      question: "Que significa el radar academico?",
-      answer: "El radar concentra fechas de pago, seleccion, cierre, entregas y pausas academicas. Al tocar una fecha se activa una animacion para reforzar el recordatorio."
+      question: "¿Qué significa el radar académico?",
+      answer: "El radar concentra fechas de pago, selección, cierre, entregas y pausas académicas. Al tocar una fecha se activa una animación para reforzar el recordatorio."
     },
     {
       category: "Calendario",
-      question: "Por que aparecen entregas junto a dias inhabiles?",
-      answer: "Porque ambas fechas afectan la planeacion. Si una entrega o pausa cae cerca de la ventana de inscripcion, conviene ajustar pagos y carga antes."
+      question: "¿Por qué aparecen entregas junto a días inhábiles?",
+      answer: "Porque ambas fechas afectan la planeación. Si una entrega o pausa cae cerca de la ventana de inscripción, conviene ajustar pagos y carga antes."
     },
     {
-      category: "Configuracion",
-      question: "Que hace Restaurar portal?",
+      category: "Configuración",
+      question: "¿Qué hace Restaurar portal?",
       answer: "Reinicia datos locales del prototipo, vuelve a la vista de escritorio y deja materias, pagos, avisos y preferencias en su estado inicial."
     },
     {
-      category: "Configuracion",
-      question: "Como afecta la vista celular al proyecto?",
-      answer: "La vista celular reacomoda contenido en una columna, mantiene el boton flotante visible y permite abrir el menu del alumno desde el icono rapido."
+      category: "Configuración",
+      question: "¿Cómo afecta la vista celular al proyecto?",
+      answer: "La vista celular reacomoda contenido en una columna, mantiene el botón flotante visible y permite abrir el menú del alumno desde el ícono rápido."
     },
     {
-      category: "Configuracion",
-      question: "Cuando conviene reducir movimiento?",
-      answer: "Conviene reducir movimiento si las animaciones distraen, si se usa un equipo limitado o si el alumno prefiere una lectura mas estable."
-    },
-    {
-      category: "Soporte",
-      question: "Que informacion debo dar al pedir soporte?",
-      answer: "Indica pagina, materia o pago afectado, mensaje visible y hora aproximada. Con eso se puede ubicar mas rapido el bloqueo o inconsistencia."
+      category: "Configuración",
+      question: "¿Cuándo conviene reducir movimiento?",
+      answer: "Conviene reducir movimiento si las animaciones distraen, si se usa un equipo limitado o si el alumno prefiere una lectura más estable."
     },
     {
       category: "Soporte",
-      question: "Puedo usar soporte sin iniciar sesion?",
-      answer: "El acceso general puede orientar, pero las respuestas contextualizadas requieren sesion para conocer pagos, materias, avisos y estado academico."
+      question: "¿Qué información debo dar al pedir soporte?",
+      answer: "Indica página, materia o pago afectado, mensaje visible y hora aproximada. Con eso se puede ubicar más rápido el bloqueo o inconsistencia."
     },
     {
       category: "Soporte",
-      question: "Que hago si el portal se ve desordenado en celular?",
-      answer: "Activa Vista celular desde el menu flotante. Si persiste, restaura el portal desde Ajustes para regresar a la configuracion base."
+      question: "¿Puedo usar soporte sin iniciar sesión?",
+      answer: "El acceso general puede orientar, pero las respuestas contextualizadas requieren sesión para conocer pagos, materias, avisos y estado académico."
+    },
+    {
+      category: "Soporte",
+      question: "¿Qué hago si el portal se ve desordenado en celular?",
+      answer: "Activa Vista celular desde el menú flotante. Si persiste, restaura el portal desde Ajustes para regresar a la configuración base."
     },
     {
       category: "Profesores",
-      question: "Como uso la informacion del docente al inscribirme?",
-      answer: "Consulta docente, horario y estado de la materia. Esa informacion ayuda a comparar grupos cuando hay cupos limitados o choques de horario."
+      question: "¿Cómo uso la información del docente al inscribirme?",
+      answer: "Consulta docente, horario y estado de la materia. Esa información ayuda a comparar grupos cuando hay cupos limitados o choques de horario."
     },
     {
       category: "Profesores",
-      question: "Por que algunos docentes aparecen ligados a laboratorio?",
-      answer: "Porque ciertos grupos dependen de espacios o practicas. El sistema resalta esos casos para revisar cupo, modalidad y asistencia antes de elegir."
+      question: "¿Por qué algunos docentes aparecen ligados a laboratorio?",
+      answer: "Porque ciertos grupos dependen de espacios o prácticas. El sistema resalta esos casos para revisar cupo, modalidad y asistencia antes de elegir."
     },
     {
       category: "Profesores",
-      question: "Que hago si necesito cambiar de profesor?",
-      answer: "Revisa alternativas en Materias o Inscripcion. Cambia solo si el horario, cupo y avance academico siguen siendo compatibles."
+      question: "¿Qué hago si necesito cambiar de profesor?",
+      answer: "Revisa alternativas en Materias o Inscripción. Cambia solo si el horario, cupo y avance académico siguen siendo compatibles."
     },
     {
       category: "Profesores",
-      question: "El portal recomienda docentes?",
-      answer: "El prototipo no califica docentes; muestra datos operativos para decidir: materia, grupo, horario, modalidad, cupo y relacion con tu ruta."
+      question: "¿El portal recomienda docentes?",
+      answer: "El prototipo no califica docentes; muestra datos operativos para decidir: materia, grupo, horario, modalidad, cupo y relación con tu ruta."
     }
   ];
 
@@ -328,7 +328,7 @@
     const visibleItems = faqs.filter((item) => item.category === state.category);
 
     if (!visibleItems.length) {
-      list.appendChild(createElement("p", "faq-empty", "No hay preguntas en esta categoria."));
+      list.appendChild(createElement("p", "faq-empty", "No hay preguntas en esta categoría."));
     } else {
       visibleItems.forEach((item, index) => {
         list.appendChild(renderItem(item, index, state.context));
@@ -345,7 +345,7 @@
 
     window.setTimeout(() => {
       if (!document.body.contains(module)) return;
-      const mark = createElement("div", "faq-question-mark", "?");
+      const mark = createElement("div", "faq-question-mark", "¿?");
       mark.setAttribute("aria-hidden", "true");
       for (let index = 0; index < 8; index += 1) {
         const spark = createElement("span", "");

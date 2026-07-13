@@ -5,7 +5,7 @@
     try {
       if (window.lucide) window.lucide.createIcons();
     } catch (error) {
-      console.warn("Iconos de avisos omitidos", error);
+      console.warn("Íconos de avisos omitidos", error);
     }
   }
 
@@ -16,7 +16,7 @@
   function priorityWeight(note) {
     if (note.unread && /pago|adeudo|bloque/i.test(note.title)) return 1;
     if (note.unread) return 2;
-    if (/cupo|inscripcion/i.test(note.type + " " + note.title)) return 3;
+    if (/cupo|inscripci[oó]n/i.test(note.type + " " + note.title)) return 3;
     return 4;
   }
 
@@ -86,7 +86,7 @@
           <h3>${note.title}</h3>
           <p>${note.time}</p>
         </div>
-        <button class="icon-button" type="button" data-read-action data-note-id="${note.id}" aria-label="${note.unread ? "Marcar aviso leido" : "Aviso leido"}">
+        <button class="icon-button" type="button" data-read-action data-note-id="${note.id}" aria-label="${note.unread ? "Marcar aviso leído" : "Aviso leído"}">
           <i data-lucide="${note.unread ? "bell-ring" : "check"}"></i>
         </button>
       </article>
@@ -107,7 +107,7 @@
         <i data-lucide="x"></i>
       </button>
       <div class="read-recap-core" aria-hidden="true"><span></span><span></span><span></span></div>
-      <span class="eyebrow">Avisos leidos</span>
+      <span class="eyebrow">Avisos leídos</span>
       <h2>3 avisos procesados</h2>
       <div class="read-recap-list">
         ${recent.map((note, index) => `
@@ -135,8 +135,8 @@
       container.innerHTML = `
         <article class="empty-state motion-empty-state">
           <i data-lucide="check-circle-2"></i>
-          <h3>Todas las tareas estan al dia</h3>
-          <p>No hay acciones academicas pendientes en este momento.</p>
+          <h3>Todas las tareas están al día</h3>
+          <p>No hay acciones académicas pendientes en este momento.</p>
         </article>
       `;
       refreshIcons();
@@ -146,7 +146,7 @@
       const done = task.status === "Terminada";
       const state = taskState(task);
       const urgent = state === "overdue" || state === "upcoming";
-      const stateLabel = done ? "Terminada" : state === "overdue" ? "Vencida" : state === "upcoming" ? "Proxima" : task.priority;
+      const stateLabel = done ? "Terminada" : state === "overdue" ? "Vencida" : state === "upcoming" ? "Próxima" : task.priority;
       return `
         <article class="notification-task ${done ? "is-done" : ""} ${urgent ? "is-urgent" : ""} is-${state}">
           <div>
@@ -179,7 +179,7 @@
         window.CampusStore?.markNotificationRead(readButton.dataset.noteId);
         renderNotifications();
         showReadRecap(before);
-        window.CampusUI?.toast("Aviso marcado como leido.");
+        window.CampusUI?.toast("Aviso marcado como leído.");
         window.CampusUI?.refreshIcons();
       }
 
@@ -197,7 +197,7 @@
         window.CampusStore?.markAllNotificationsRead();
         renderNotifications();
         showReadRecap(before);
-        window.CampusUI?.toast("Todos los avisos quedaron marcados como leidos.");
+        window.CampusUI?.toast("Todos los avisos quedaron marcados como leídos.");
         window.CampusUI?.refreshIcons();
         return;
       }

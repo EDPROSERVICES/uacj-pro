@@ -37,7 +37,7 @@
       flow.innerHTML = `
         <span>Inicio</span>
         <span>Login</span>
-        <span>Inscripcion</span>
+        <span>Inscripción</span>
         <span>Pagos</span>
         <span>Avisos</span>
       `;
@@ -72,4 +72,3 @@
   document.addEventListener("uacj:motion-ready", init);
   document.addEventListener("uacj:runtime-recovered", init);
 })();
-

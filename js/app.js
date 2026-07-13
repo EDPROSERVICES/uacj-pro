@@ -202,7 +202,7 @@
     const credit = document.createElement("p");
     credit.className = "project-credit";
     credit.dataset.projectCredit = "";
-    credit.textContent = "Proyecto creado por Edson Martinez Salazar - ED Pro Services IT. WhatsApp: 657 2 76 68 13. Telegram: 656 8 27 89 63.";
+    credit.textContent = "Proyecto creado por Edson Martínez Salazar - ED Pro Services IT. WhatsApp: 657 2 76 68 13. Telegram: 656 8 27 89 63.";
     content.appendChild(credit);
   }
 
@@ -307,7 +307,7 @@
       const button = event.target.closest("[data-logout-session]");
       if (!button) return;
       window.CampusAPI?.logout?.();
-      window.CampusUI?.toast("Sesion cerrada.");
+      window.CampusUI?.toast("Sesión cerrada.");
       window.setTimeout(() => {
         window.location.href = "login.html";
       }, 500);
@@ -329,7 +329,7 @@
       if (confirmButton && dialog) {
         dialog.close?.("confirmed");
         dialog.removeAttribute("open");
-        window.CampusUI?.toast("Accion confirmada.");
+        window.CampusUI?.toast("Acción confirmada.");
       }
     });
   }

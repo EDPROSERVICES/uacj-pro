@@ -16,7 +16,7 @@
         <div class="progress-track"><span class="progress-fill" data-progress="${subject.progress}"></span></div>
         <div class="list-item">
           <span>${subject.schedule}</span>
-          <strong>${subject.credits} creditos</strong>
+          <strong>${subject.credits} créditos</strong>
         </div>
       </article>
     `).join("");
@@ -30,7 +30,7 @@
       container.innerHTML = `
         <article class="empty-state motion-empty-state">
           <i data-lucide="check-circle-2"></i>
-          <h3>Todas las tareas estan al dia</h3>
+          <h3>Todas las tareas están al día</h3>
           <p>No hay actividades pendientes para mostrar.</p>
         </article>
       `;
@@ -43,7 +43,7 @@
       const state = taskState(task, daysLeft);
       const urgent = state === "overdue" || state === "upcoming";
       const progress = Math.max(8, Math.min(100, 100 - (daysLeft * 14)));
-      const stateLabel = done ? "Completada" : state === "overdue" ? "Vencida" : state === "upcoming" ? "Proxima" : "En seguimiento";
+      const stateLabel = done ? "Completada" : state === "overdue" ? "Vencida" : state === "upcoming" ? "Próxima" : "En seguimiento";
       return `
         <article class="task-card reveal ${urgent ? "is-urgent" : ""} ${done ? "is-done" : ""} is-${state}" data-search-item="tasks">
           <div>

@@ -3,7 +3,7 @@
     try {
       if (window.lucide) window.lucide.createIcons();
     } catch (error) {
-      console.warn("Iconos de pagos omitidos", error);
+      console.warn("Íconos de pagos omitidos", error);
     }
   }
 
@@ -66,7 +66,7 @@
 
     if (missing) {
       if (pending === 0) {
-        missing.textContent = "Todos los pagos estan liberados para continuar la inscripcion.";
+        missing.textContent = "Todos los pagos están liberados para continuar la inscripción.";
         missing.classList.add("success");
       } else {
         const pendingPayments = payments.filter((payment) => payment.status !== "Pagado");
@@ -74,7 +74,7 @@
         const next = pendingPayments
           .slice()
           .sort((a, b) => daysUntil(a.due) - daysUntil(b.due))[0];
-        missing.textContent = `Faltan ${pending} pago(s) por liberar: ${remaining.toLocaleString("es-MX", { style: "currency", currency: "MXN" })}. Proximo: ${next?.concept || "pago pendiente"}.`;
+        missing.textContent = `Faltan ${pending} pago(s) por liberar: ${remaining.toLocaleString("es-MX", { style: "currency", currency: "MXN" })}. Próximo: ${next?.concept || "pago pendiente"}.`;
         missing.classList.remove("success");
       }
     }
@@ -171,12 +171,12 @@
     recap.innerHTML = `
       <span class="eyebrow">Pago confirmado</span>
       <h2>${receipt.concept}</h2>
-      <p>El sistema recalculo tu liberacion de pagos con el monto realmente pagado.</p>
+      <p>El sistema recalculó tu liberación de pagos con el monto realmente pagado.</p>
       <div class="payment-recap-grid">
         <span><small>Folio</small><strong>${receipt.folio}</strong></span>
         <span><small>Monto</small><strong>${receipt.amount}</strong></span>
         <span><small>Estado</small><strong>${receipt.status}</strong></span>
-        <span><small>Liberacion</small><strong>${percent}%</strong></span>
+        <span><small>Liberación</small><strong>${percent}%</strong></span>
       </div>
       <div class="payment-recap-actions">
         <button class="payment-recap-download" type="button" data-download-receipt data-receipt-id="${receipt.folio}">
@@ -204,7 +204,7 @@
 
     list.innerHTML = payments.map((payment) => {
       const state = paymentState(payment);
-      const stateLabel = state === "paid" ? "Pagado" : state === "overdue" ? "Vencido" : state === "soon" ? "Proximo vencimiento" : "Pendiente";
+      const stateLabel = state === "paid" ? "Pagado" : state === "overdue" ? "Vencido" : state === "soon" ? "Próximo vencimiento" : "Pendiente";
       return `
       <article class="payment-row ${payment.status === "Pagado" ? "is-paid" : "is-pending"} is-${state}" data-search-item="payments">
         <div>
