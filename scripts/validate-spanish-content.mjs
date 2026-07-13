@@ -212,6 +212,11 @@ const technicalJavascriptStrings = [
   /^[a-z0-9_]+-[a-z0-9_-]+$/i
 ];
 
+const requiredAssetVersions = new Map([
+  ["js/fake-backend.js", "20260713a"],
+  ["js/subjects.js", "20260713a"]
+]);
+
 function walk(directory) {
   return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
     if (entry.isDirectory() && excludedDirectories.has(entry.name)) return [];
@@ -385,6 +390,11 @@ for (const file of files) {
     }
     if (!/<html\s+[^>]*lang=["']es["']/i.test(source)) {
       failures.push(`${relative}: falta lang="es".`);
+    }
+    for (const [asset, version] of requiredAssetVersions) {
+      if (source.includes(asset) && !source.includes(`${asset}?v=${version}`)) {
+        failures.push(`${relative}: ${asset} debe usar la versión de caché ${version}.`);
+      }
     }
   }
 
