@@ -23,6 +23,10 @@ const requiredAccents = new Map(Object.entries({
   atencion: "atención",
   autenticacion: "autenticación",
   boton: "botón",
+  basica: "básica",
+  basicas: "básicas",
+  basico: "básico",
+  basicos: "básicos",
   busqueda: "búsqueda",
   calificacion: "calificación",
   categoria: "categoría",
@@ -52,6 +56,10 @@ const requiredAccents = new Map(Object.entries({
   dinamico: "dinámico",
   diseno: "diseño",
   educacion: "educación",
+  electronica: "electrónica",
+  electronicas: "electrónicas",
+  electronico: "electrónico",
+  electronicos: "electrónicos",
   ejecucion: "ejecución",
   evaluacion: "evaluación",
   excepcion: "excepción",
@@ -59,6 +67,7 @@ const requiredAccents = new Map(Object.entries({
   exportacion: "exportación",
   exito: "éxito",
   facil: "fácil",
+  fisica: "física",
   friccion: "fricción",
   grafica: "gráfica",
   graficas: "gráficas",
@@ -70,6 +79,7 @@ const requiredAccents = new Map(Object.entries({
   implementacion: "implementación",
   informacion: "información",
   ingenieria: "ingeniería",
+  ingles: "inglés",
   inscripcion: "inscripción",
   inhabil: "inhábil",
   inhabiles: "inhábiles",
@@ -86,6 +96,7 @@ const requiredAccents = new Map(Object.entries({
   mas: "más",
   matricula: "matrícula",
   matriculas: "matrículas",
+  matematicas: "matemáticas",
   menu: "menú",
   metodo: "método",
   metricas: "métricas",
@@ -149,8 +160,14 @@ const requiredAccents = new Map(Object.entries({
   transicion: "transición",
   todavia: "todavía",
   ubicacion: "ubicación",
+  unica: "única",
+  unicas: "únicas",
+  unico: "único",
+  unicos: "únicos",
   ultima: "última",
   ultimo: "último",
+  util: "útil",
+  utiles: "útiles",
   validacion: "validación",
   verificacion: "verificación",
   version: "versión",
@@ -181,7 +198,8 @@ const requiredTextCorrections = new Map([
   ["matrícula valida", "matrícula válida"],
   ["si cambie muchos datos", "si cambié muchos datos"],
   ["Campana de pagos", "Campaña de pagos"],
-  ["Edson Martinez Salazar", "Edson Martínez Salazar"]
+  ["Edson Martinez Salazar", "Edson Martínez Salazar"],
+  ["dia(s) restantes", "día restante / días restantes"]
 ]);
 
 const technicalJavascriptStrings = [
@@ -218,26 +236,120 @@ function htmlVisibleSegments(source) {
 
 function javascriptStrings(source) {
   const strings = [];
-  const pattern = /(["'`])(?:\\.|(?!\1)[\s\S])*?\1/g;
-  for (const match of source.matchAll(pattern)) {
-    const value = match[0].slice(1, -1);
-    if (technicalJavascriptStrings.some((expression) => expression.test(value))) continue;
-    if (match[0][0] === "`" && /<\/?[a-z][^>]*>/i.test(value)) {
+  let cursor = 0;
+
+  function append(value) {
+    const tokens = value.trim().split(/\s+/);
+    const looksLikeClassList = tokens.length > 0
+      && tokens.every((token) => /^[a-z0-9_-]+$/i.test(token))
+      && tokens.some((token) => token.includes("-"));
+    if (technicalJavascriptStrings.some((expression) => expression.test(value)) || looksLikeClassList) return;
+    if (/<\/?[a-z][^>]*>/i.test(value)) {
       strings.push(...htmlVisibleSegments(value));
     } else {
       strings.push(value);
     }
   }
-  const nestedPattern = /(["'])(?:\\.|(?!\1)[\s\S])*?\1/g;
-  for (const match of source.matchAll(nestedPattern)) {
-    const value = match[0].slice(1, -1);
-    const tokens = value.trim().split(/\s+/);
-    const looksLikeClassList = tokens.length > 0
-      && tokens.every((token) => /^[a-z0-9_-]+$/i.test(token))
-      && tokens.some((token) => token.includes("-"));
-    if (technicalJavascriptStrings.some((expression) => expression.test(value)) || looksLikeClassList) continue;
-    strings.push(value);
+
+  function readQuoted(quote) {
+    cursor += 1;
+    let value = "";
+    while (cursor < source.length) {
+      const character = source[cursor];
+      if (character === "\\") {
+        value += source.slice(cursor, cursor + 2);
+        cursor += 2;
+        continue;
+      }
+      if (character === quote) {
+        cursor += 1;
+        append(value);
+        return;
+      }
+      value += character;
+      cursor += 1;
+    }
   }
+
+  function readExpression() {
+    let depth = 1;
+    while (cursor < source.length && depth > 0) {
+      const character = source[cursor];
+      if (character === '"' || character === "'") {
+        readQuoted(character);
+        continue;
+      }
+      if (character === "`") {
+        readTemplate();
+        continue;
+      }
+      if (character === "/" && source[cursor + 1] === "/") {
+        cursor += 2;
+        while (cursor < source.length && source[cursor] !== "\n") cursor += 1;
+        continue;
+      }
+      if (character === "/" && source[cursor + 1] === "*") {
+        cursor += 2;
+        while (cursor < source.length && !(source[cursor] === "*" && source[cursor + 1] === "/")) cursor += 1;
+        cursor += 2;
+        continue;
+      }
+      if (character === "{") depth += 1;
+      if (character === "}") depth -= 1;
+      cursor += 1;
+    }
+  }
+
+  function readTemplate() {
+    cursor += 1;
+    let value = "";
+    while (cursor < source.length) {
+      const character = source[cursor];
+      if (character === "\\") {
+        value += source.slice(cursor, cursor + 2);
+        cursor += 2;
+        continue;
+      }
+      if (character === "`") {
+        cursor += 1;
+        append(value);
+        return;
+      }
+      if (character === "$" && source[cursor + 1] === "{") {
+        value += "{dato}";
+        cursor += 2;
+        readExpression();
+        continue;
+      }
+      value += character;
+      cursor += 1;
+    }
+  }
+
+  while (cursor < source.length) {
+    const character = source[cursor];
+    if (character === '"' || character === "'") {
+      readQuoted(character);
+      continue;
+    }
+    if (character === "`") {
+      readTemplate();
+      continue;
+    }
+    if (character === "/" && source[cursor + 1] === "/") {
+      cursor += 2;
+      while (cursor < source.length && source[cursor] !== "\n") cursor += 1;
+      continue;
+    }
+    if (character === "/" && source[cursor + 1] === "*") {
+      cursor += 2;
+      while (cursor < source.length && !(source[cursor] === "*" && source[cursor + 1] === "/")) cursor += 1;
+      cursor += 2;
+      continue;
+    }
+    cursor += 1;
+  }
+
   return strings;
 }
 

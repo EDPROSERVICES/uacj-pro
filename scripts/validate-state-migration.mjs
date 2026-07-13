@@ -9,7 +9,7 @@ const backendSource = fs.readFileSync(path.join(root, "js", "fake-backend.js"), 
 const notificationsSource = fs.readFileSync(path.join(root, "js", "notifications.js"), "utf8");
 
 const legacyState = {
-  version: 5,
+  version: 6,
   student: {
     name: "Doctora Vianey Cruz",
     career: "Ingenieria en Software",
@@ -45,6 +45,12 @@ const legacyState = {
       type: "Academico",
       title: "Tu inscripcion requiere revision.",
       unread: true
+    },
+    {
+      id: "legacy-note-expanded",
+      type: "Tecnico",
+      title: "Informacion util sobre una unica configuracion electronica.",
+      unread: true
     }
   ]
 };
@@ -76,7 +82,7 @@ vm.runInNewContext(backendSource, {
 });
 
 const migrated = window.CampusData;
-assert.equal(migrated.version, 6);
+assert.equal(migrated.version, 7);
 assert.equal(migrated.student.name, "Doctor Josué Domínguez");
 assert.equal(migrated.student.career, "Ingeniería en Software");
 assert.equal(migrated.student.semester, "6.º semestre");
@@ -88,10 +94,12 @@ assert.equal(migrated.enrollment[0].hold, "Revisión");
 assert.equal(migrated.enrollment[0].scheduleBlocks[0].day, "Mié");
 assert.equal(migrated.notifications[0].type, "Académico");
 assert.equal(migrated.notifications[0].title, "Tu inscripción requiere revisión.");
+assert.equal(migrated.notifications[1].type, "Técnico");
+assert.equal(migrated.notifications[1].title, "Información útil sobre una única configuración electrónica.");
 assert.match(notificationsSource, /inscripci\[oó\]n/);
 
 const persisted = JSON.parse(storage.get("uacj-smart-campus-state-v2"));
-assert.equal(persisted.version, 6);
+assert.equal(persisted.version, 7);
 assert.equal(persisted.student.name, "Doctor Josué Domínguez");
 
-console.log("MIGRACIÓN DE ESTADO: READY (v5 -> v6)");
+console.log("MIGRACIÓN DE ESTADO: READY (v6 -> v7)");
