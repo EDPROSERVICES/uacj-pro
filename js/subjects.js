@@ -44,6 +44,7 @@
       const urgent = state === "overdue" || state === "upcoming";
       const progress = Math.max(8, Math.min(100, 100 - (daysLeft * 14)));
       const stateLabel = done ? "Completada" : state === "overdue" ? "Vencida" : state === "upcoming" ? "Próxima" : "En seguimiento";
+      const remainingDaysLabel = daysLeft === 1 ? "1 día restante" : `${daysLeft} días restantes`;
       return `
         <article class="task-card reveal ${urgent ? "is-urgent" : ""} ${done ? "is-done" : ""} is-${state}" data-search-item="tasks">
           <div>
@@ -58,7 +59,7 @@
           </dl>
           <div class="task-countdown" aria-label="Tiempo restante para ${task.title}">
             <span style="--task-progress:${progress}%"></span>
-            <small>${done ? "Completada" : daysLeft <= 0 ? "Entrega inmediata" : `${daysLeft} dia(s) restantes`}</small>
+            <small>${done ? "Completada" : daysLeft <= 0 ? "Entrega inmediata" : remainingDaysLabel}</small>
           </div>
           <button class="task-toggle" type="button" data-task-toggle data-task-id="${task.id}" aria-pressed="${done ? "true" : "false"}">
             <i data-lucide="${done ? "check-circle-2" : "circle"}"></i>
