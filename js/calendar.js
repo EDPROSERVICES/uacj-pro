@@ -6,7 +6,7 @@
       window.CampusUI?.refreshIcons?.();
       if (window.lucide) window.lucide.createIcons();
     } catch (error) {
-      console.warn("Iconos de calendario omitidos", error);
+      console.warn("Íconos de calendario omitidos", error);
     }
   }
 
@@ -30,20 +30,20 @@
     const ics = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//UACJ Smart Campus//Calendario Academico//ES",
+      "PRODID:-//UACJ Smart Campus//Calendario Académico//ES",
       "BEGIN:VEVENT",
       "UID:uacj-inscripcion-2026@smart-campus",
       "DTSTAMP:20260514T060000Z",
       "DTSTART;VALUE=DATE:20260518",
-      "SUMMARY:Ventana de seleccion de materias UACJ",
-      "DESCRIPTION:Revisa cupos, adeudos, horarios y confirma tu inscripcion.",
+      "SUMMARY:Ventana de selección de materias UACJ",
+      "DESCRIPTION:Revisa cupos, adeudos, horarios y confirma tu inscripción.",
       "END:VEVENT",
       "BEGIN:VEVENT",
       "UID:uacj-cierre-ajustes-2026@smart-campus",
       "DTSTAMP:20260514T060000Z",
       "DTSTART;VALUE=DATE:20260521",
-      "SUMMARY:Cierre de ajustes y confirmacion final",
-      "DESCRIPTION:Ultimo dia para confirmar la ruta academica.",
+      "SUMMARY:Cierre de ajustes y confirmación final",
+      "DESCRIPTION:Último día para confirmar la ruta académica.",
       "END:VEVENT",
       "END:VCALENDAR"
     ].join("\r\n");
@@ -102,13 +102,13 @@
     document.addEventListener("click", (event) => {
       const node = event.target.closest("[data-holiday-burst]");
       if (!node) return;
-      const label = node.dataset.holiday || "dia inhabil";
+      const label = node.dataset.holiday || "día inhábil";
       node.classList.remove("is-bursting");
       void node.offsetWidth;
       node.classList.add("is-bursting");
-      if (detail) detail.textContent = `${label}: pausa academica marcada. Revisa pagos, tareas y ajustes antes de esta fecha.`;
+      if (detail) detail.textContent = `${label}: pausa académica marcada. Revisa pagos, tareas y ajustes antes de esta fecha.`;
       createBurst(node, label);
-      window.CampusUI?.toast?.(`${label}: dia inhabil destacado.`);
+      window.CampusUI?.toast?.(`${label}: día inhábil destacado.`);
     });
   }
 

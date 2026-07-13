@@ -10,7 +10,7 @@
       node.tabIndex = 0;
       node.setAttribute("role", "button");
       node.setAttribute("aria-pressed", "false");
-      node.setAttribute("aria-label", `Resaltar ruta academica de ${node.textContent.trim()}`);
+      node.setAttribute("aria-label", `Resaltar ruta académica de ${node.textContent.trim()}`);
     });
 
     function clearRoute() {

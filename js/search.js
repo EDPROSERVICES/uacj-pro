@@ -1,21 +1,21 @@
 (function () {
   const pages = [
-    { type: "Navegacion", title: "Inicio", detail: "Panel principal del alumno", url: "dashboard-student.html" },
-    { type: "Navegacion", title: "Materias", detail: "Oferta, docentes, avance y tareas", url: "subjects.html" },
-    { type: "Navegacion", title: "Mapa curricular", detail: "Ruta academica y avance", url: "curriculum.html" },
-    { type: "Navegacion", title: "Inscripcion", detail: "Plan sugerido, cupos y confirmacion", url: "enrollment.html" },
-    { type: "Navegacion", title: "Calendario", detail: "Fechas criticas y cierre de ajustes", url: "calendar.html" },
-    { type: "Navegacion", title: "Avisos", detail: "Alertas academicas, pagos y cupos", url: "notifications.html" },
-    { type: "Navegacion", title: "Pagos", detail: "Adeudos, recibos y liberaciones", url: "payments.html" },
-    { type: "Navegacion", title: "Ajustes", detail: "Tema, movimiento y preferencias", url: "settings.html" },
+    { type: "Navegación", title: "Inicio", detail: "Panel principal del alumno", url: "dashboard-student.html" },
+    { type: "Navegación", title: "Materias", detail: "Oferta, docentes, avance y tareas", url: "subjects.html" },
+    { type: "Navegación", title: "Mapa curricular", detail: "Ruta académica y avance", url: "curriculum.html" },
+    { type: "Navegación", title: "Inscripción", detail: "Plan sugerido, cupos y confirmación", url: "enrollment.html" },
+    { type: "Navegación", title: "Calendario", detail: "Fechas críticas y cierre de ajustes", url: "calendar.html" },
+    { type: "Navegación", title: "Avisos", detail: "Alertas académicas, pagos y cupos", url: "notifications.html" },
+    { type: "Navegación", title: "Pagos", detail: "Adeudos, recibos y liberaciones", url: "payments.html" },
+    { type: "Navegación", title: "Ajustes", detail: "Tema, movimiento y preferencias", url: "settings.html" },
     { type: "Soporte", title: "Soporte", detail: "FAQ y ayuda contextual", url: "support.html" }
   ];
 
   const actions = [
-    { type: "Accion", title: "Optimizar horario", detail: "Revisar inscripcion con plan sugerido", url: "enrollment.html" },
-    { type: "Accion", title: "Validar seleccion", detail: "Revisar choques, cupos y adeudos", url: "enrollment.html" },
-    { type: "Accion", title: "Restaurar portal", detail: "Disponible en Ajustes", url: "settings.html" },
-    { type: "Accion", title: "Pagar adeudo", detail: "Liberar bloqueo de inscripcion", url: "payments.html" }
+    { type: "Acción", title: "Optimizar horario", detail: "Revisar inscripción con plan sugerido", url: "enrollment.html" },
+    { type: "Acción", title: "Validar selección", detail: "Revisar choques, cupos y adeudos", url: "enrollment.html" },
+    { type: "Acción", title: "Restaurar portal", detail: "Disponible en Ajustes", url: "settings.html" },
+    { type: "Acción", title: "Pagar adeudo", detail: "Liberar bloqueo de inscripción", url: "payments.html" }
   ];
 
   function normalize(value) {
@@ -95,7 +95,7 @@
       const button = createElement("button", "icon-button search-trigger");
       button.type = "button";
       button.dataset.globalSearchOpen = "";
-      button.setAttribute("aria-label", "Mostrar busqueda global");
+      button.setAttribute("aria-label", "Mostrar búsqueda global");
       button.innerHTML = '<i data-lucide="search"></i><span class="sr-only">Buscar</span>';
       const theme = topbar.querySelector("[data-theme-toggle]");
       topbar.insertBefore(button, theme || topbar.lastElementChild);
@@ -110,11 +110,11 @@
     panel.dataset.globalSearch = "";
     panel.hidden = true;
     panel.innerHTML = `
-      <div class="global-search-dialog" role="dialog" aria-modal="true" aria-label="Busqueda global">
+      <div class="global-search-dialog" role="dialog" aria-modal="true" aria-label="Búsqueda global">
         <header>
           <i data-lucide="search"></i>
           <input type="search" data-global-search-input placeholder="Buscar materias, tareas, pagos, avisos o soporte" aria-label="Buscar en UACJ Smart Campus">
-          <button class="icon-button" type="button" data-global-search-close aria-label="Cerrar busqueda"><i data-lucide="x"></i></button>
+          <button class="icon-button" type="button" data-global-search-close aria-label="Cerrar búsqueda"><i data-lucide="x"></i></button>
         </header>
         <div class="global-search-results" data-global-search-results></div>
       </div>

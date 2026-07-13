@@ -3,7 +3,7 @@
     try {
       if (window.lucide) window.lucide.createIcons();
     } catch (error) {
-      console.warn("Iconos de dashboard omitidos", error);
+      console.warn("Íconos de dashboard omitidos", error);
     }
   }
 

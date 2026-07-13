@@ -52,7 +52,7 @@
       setSubmitBusy();
       submit?.classList.add("is-scanning");
       document.dispatchEvent(new CustomEvent("uacj:login-validation-start", { detail: { target: getReturnTarget("dashboard-student.html") } }));
-      if (status) status.textContent = "Validando identidad UACJ, adeudos y ventana de inscripcion...";
+      if (status) status.textContent = "Validando identidad UACJ, adeudos y ventana de inscripción...";
 
       let response;
       try {
@@ -61,7 +61,7 @@
           new Promise((resolve) => {
             window.setTimeout(() => resolve({
               ok: false,
-              message: "La validacion tardo mas de lo esperado. Intenta nuevamente."
+              message: "La validación tardó más de lo esperado. Intenta nuevamente."
             }), 5200);
           })
         ]);
@@ -76,7 +76,7 @@
         resetSubmit();
         document.dispatchEvent(new CustomEvent("uacj:login-validation-failed", { detail: { message: response.message } }));
         if (status) status.textContent = response.message || "No fue posible validar el acceso.";
-        window.CampusUI?.toast(response.message || "Revisa matricula, correo o telefono registrado.", "warning");
+        window.CampusUI?.toast(response.message || "Revisa matrícula, correo o teléfono registrado.", "warning");
         return;
       }
 

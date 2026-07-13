@@ -25,7 +25,7 @@
         window.lucide.createIcons();
       }
     } catch (error) {
-      console.warn("Iconos omitidos durante el cambio de tema", error);
+      console.warn("Íconos omitidos durante el cambio de tema", error);
     }
   }
 

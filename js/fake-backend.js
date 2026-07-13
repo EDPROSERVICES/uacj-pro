@@ -3,7 +3,7 @@
   const themeStorageKey = "uacj-smart-campus-theme";
 
   const defaultState = {
-    version: 5,
+    version: 6,
     updatedAt: null,
     session: {
       authenticated: false,
@@ -22,11 +22,11 @@
       theme: "dark"
     },
     student: {
-      name: "Doctora Vianey Cruz",
+      name: "Doctor Josué Domínguez",
       id: "2026001",
       phone: "6561234567",
-      career: "Ingenieria en Software",
-      semester: "6to semestre",
+      career: "Ingeniería en Software",
+      semester: "6.º semestre",
       gpa: 9.3,
       progress: 72,
       credits: 246,
@@ -34,41 +34,41 @@
       aiScore: 94
     },
     metrics: [
-      { label: "Avance academico", value: 72, suffix: "%", trend: "+8.2%" },
+      { label: "Avance académico", value: 72, suffix: "%", trend: "+8.2%" },
       { label: "Promedio actual", value: 9.3, suffix: "", trend: "+0.4" },
-      { label: "Creditos activos", value: 42, suffix: "", trend: "6 materias" },
+      { label: "Créditos activos", value: 42, suffix: "", trend: "6 materias" },
       { label: "Listo para inscribir", value: 94, suffix: "%", trend: "Sin bloqueo" }
     ],
     adminMetrics: [
       { label: "Alumnos activos", value: 28742, suffix: "", trend: "+4.8%" },
-      { label: "Carga de inscripcion", value: 86, suffix: "%", trend: "Semana pico" },
+      { label: "Carga de inscripción", value: 86, suffix: "%", trend: "Semana pico" },
       { label: "Casos abiertos", value: 438, suffix: "", trend: "-12%" },
       { label: "Pagos liberados", value: 91, suffix: "%", trend: "+6%" }
     ],
     subjects: [
-      { code: "IHC-402", name: "Interaccion Humano-Computadora", teacher: "Patricia de la Pena", credits: 8, progress: 84, schedule: "Lun/Mie 10:00", status: "Activa" },
-      { code: "SIS-318", name: "Sistemas Inteligentes", teacher: "Rene Noriega", credits: 8, progress: 76, schedule: "Mar/Jue 12:00", status: "Activa" },
-      { code: "DAT-221", name: "Estructuras de Datos", teacher: "Laura Quintana", credits: 7, progress: 69, schedule: "Lun/Mie 14:00", status: "Revision" },
+      { code: "IHC-402", name: "Interacción Humano-Computadora", teacher: "Patricia de la Peña", credits: 8, progress: 84, schedule: "Lun/Mié 10:00", status: "Activa" },
+      { code: "SIS-318", name: "Sistemas Inteligentes", teacher: "René Noriega", credits: 8, progress: 76, schedule: "Mar/Jue 12:00", status: "Activa" },
+      { code: "DAT-221", name: "Estructuras de Datos", teacher: "Laura Quintana", credits: 7, progress: 69, schedule: "Lun/Mié 14:00", status: "Revisión" },
       { code: "SEG-305", name: "Fundamentos de Ciberseguridad", teacher: "Marco Silva", credits: 7, progress: 91, schedule: "Vie 09:00", status: "Activa" },
       { code: "NUB-410", name: "Arquitectura en la Nube", teacher: "Andrea Montes", credits: 6, progress: 58, schedule: "Mar/Jue 16:00", status: "Laboratorio" },
-      { code: "MLA-330", name: "Machine Learning Aplicado", teacher: "Sofia Ramirez", credits: 8, progress: 63, schedule: "Mie/Vie 11:00", status: "Activa" }
+      { code: "MLA-330", name: "Machine Learning Aplicado", teacher: "Sofía Ramírez", credits: 8, progress: 63, schedule: "Mié/Vie 11:00", status: "Activa" }
     ],
     enrollment: [
       {
         nrc: "12345",
         code: "IHC-402",
-        subject: "Interaccion Humano-Computadora",
+        subject: "Interacción Humano-Computadora",
         seatsAvailable: 5,
         seatsTotal: 30,
-        mode: "Hibrida",
+        mode: "Híbrida",
         risk: "Bajo",
         match: 98,
         hold: "Libre",
         status: "available",
-        scheduleLabel: "Lun/Mie 10:00-11:30",
+        scheduleLabel: "Lun/Mié 10:00-11:30",
         scheduleBlocks: [
           { day: "Lun", start: "10:00", end: "11:30" },
-          { day: "Mie", start: "10:00", end: "11:30" }
+          { day: "Mié", start: "10:00", end: "11:30" }
         ],
         recommendation: "Prioridad alta"
       },
@@ -99,22 +99,22 @@
         mode: "Laboratorio",
         risk: "Medio",
         match: 87,
-        hold: "Revision",
+        hold: "Revisión",
         status: "available",
-        scheduleLabel: "Lun/Mie 14:00-15:30",
+        scheduleLabel: "Lun/Mié 14:00-15:30",
         scheduleBlocks: [
           { day: "Lun", start: "14:00", end: "15:30" },
-          { day: "Mie", start: "14:00", end: "15:30" }
+          { day: "Mié", start: "14:00", end: "15:30" }
         ],
         recommendation: "Agregar grupo alterno"
       },
       {
         nrc: "44881",
         code: "IA-330",
-        subject: "Diseno de Productos con IA",
+        subject: "Diseño de Productos con IA",
         seatsAvailable: 18,
         seatsTotal: 30,
-        mode: "En linea",
+        mode: "En línea",
         risk: "Bajo",
         match: 91,
         hold: "Libre",
@@ -124,23 +124,23 @@
           { day: "Mar", start: "12:30", end: "14:00" },
           { day: "Jue", start: "12:30", end: "14:00" }
         ],
-        recommendation: "Buena opcion electiva"
+        recommendation: "Buena opción electiva"
       }
     ],
     notifications: [
-      { id: "n1", type: "Asesor IA", title: "Tu ventana recomendada de inscripcion abre hoy a las 20:00.", time: "Hace 4 min", unread: true },
-      { id: "n2", type: "Pago", title: "Tienes un adeudo que podria bloquear la inscripcion en 3 dias.", time: "Hace 22 min", unread: true },
+      { id: "n1", type: "Asesor IA", title: "Tu ventana recomendada de inscripción abre hoy a las 20:00.", time: "Hace 4 min", unread: true },
+      { id: "n2", type: "Pago", title: "Tienes un adeudo que podría bloquear la inscripción en 3 días.", time: "Hace 22 min", unread: true },
       { id: "n3", type: "Cupo", title: "Se liberaron lugares en Sistemas Inteligentes.", time: "Hace 1 hora", unread: false },
-      { id: "n4", type: "Academico", title: "La calificacion de laboratorio de Estructuras de Datos fue publicada.", time: "Hace 2 horas", unread: false }
+      { id: "n4", type: "Académico", title: "La calificación de laboratorio de Estructuras de Datos fue publicada.", time: "Hace 2 horas", unread: false }
     ],
     tasks: [
-      { id: "t1", subject: "Sistemas Inteligentes", title: "Entregar propuesta de agente academico", due: "17 mayo 2026", status: "Pendiente", priority: "Alta", description: "Subir documento con objetivo, datos requeridos y criterio de validacion." },
-      { id: "t2", subject: "Interaccion Humano-Computadora", title: "Evaluacion heuristica del flujo de inscripcion", due: "18 mayo 2026", status: "No entregada", priority: "Alta", description: "Revisar pasos, carga cognitiva, retroalimentacion y prevencion de errores." },
-      { id: "t3", subject: "Estructuras de Datos", title: "Practica de arboles balanceados", due: "20 mayo 2026", status: "En progreso", priority: "Media", description: "Completar implementacion y captura de pruebas unitarias." },
-      { id: "t4", subject: "Fundamentos de Ciberseguridad", title: "Cuestionario de autenticacion", due: "22 mayo 2026", status: "Pendiente", priority: "Media", description: "Responder preguntas sobre sesiones, factores de riesgo y proteccion de datos." }
+      { id: "t1", subject: "Sistemas Inteligentes", title: "Entregar propuesta de agente académico", due: "17 mayo 2026", status: "Pendiente", priority: "Alta", description: "Subir documento con objetivo, datos requeridos y criterio de validación." },
+      { id: "t2", subject: "Interacción Humano-Computadora", title: "Evaluación heurística del flujo de inscripción", due: "18 mayo 2026", status: "No entregada", priority: "Alta", description: "Revisar pasos, carga cognitiva, retroalimentación y prevención de errores." },
+      { id: "t3", subject: "Estructuras de Datos", title: "Práctica de árboles balanceados", due: "20 mayo 2026", status: "En progreso", priority: "Media", description: "Completar implementación y captura de pruebas unitarias." },
+      { id: "t4", subject: "Fundamentos de Ciberseguridad", title: "Cuestionario de autenticación", due: "22 mayo 2026", status: "Pendiente", priority: "Media", description: "Responder preguntas sobre sesiones, factores de riesgo y protección de datos." }
     ],
     payments: [
-      { id: "p1", concept: "Inscripcion 2026-A", amount: 8420, amountLabel: "$8,420 MXN", status: "Pendiente", due: "15 mayo 2026", receipt: null },
+      { id: "p1", concept: "Inscripción 2026-A", amount: 8420, amountLabel: "$8,420 MXN", status: "Pendiente", due: "15 mayo 2026", receipt: null },
       { id: "p2", concept: "Cuota de laboratorio", amount: 920, amountLabel: "$920 MXN", status: "Pendiente", due: "16 mayo 2026", receipt: null },
       { id: "p3", concept: "Servicios universitarios", amount: 310, amountLabel: "$310 MXN", status: "Pendiente", due: "17 mayo 2026", receipt: null },
       { id: "p4", concept: "Credencial universitaria", amount: 180, amountLabel: "$180 MXN", status: "Pagado", due: "12 abril 2026", receipt: { folio: "UACJ-2026-0412-0180", date: "12 abril 2026", concept: "Credencial universitaria", amount: "$180 MXN", status: "Pagado" } },
@@ -200,11 +200,103 @@
     ));
   }
 
+  const legacyAccentMap = {
+    academica: "académica",
+    academicas: "académicas",
+    academico: "académico",
+    academicos: "académicos",
+    arbol: "árbol",
+    arboles: "árboles",
+    autenticacion: "autenticación",
+    calificacion: "calificación",
+    categoria: "categoría",
+    combinacion: "combinación",
+    comunicacion: "comunicación",
+    condicion: "condición",
+    configuracion: "configuración",
+    confirmacion: "confirmación",
+    creditos: "créditos",
+    critica: "crítica",
+    criticas: "críticas",
+    critico: "crítico",
+    criticos: "críticos",
+    descripcion: "descripción",
+    desempeno: "desempeño",
+    dia: "día",
+    dias: "días",
+    diseno: "diseño",
+    evaluacion: "evaluación",
+    heuristica: "heurística",
+    hibrida: "híbrida",
+    implementacion: "implementación",
+    ingenieria: "ingeniería",
+    inscripcion: "inscripción",
+    interaccion: "interacción",
+    leido: "leído",
+    leidos: "leídos",
+    linea: "línea",
+    matricula: "matrícula",
+    mie: "mié",
+    notificacion: "notificación",
+    opcion: "opción",
+    practica: "práctica",
+    prerequisitos: "prerrequisitos",
+    prevencion: "prevención",
+    proteccion: "protección",
+    recomendacion: "recomendación",
+    revision: "revisión",
+    seleccion: "selección",
+    sesion: "sesión",
+    telefono: "teléfono",
+    validacion: "validación"
+  };
+
+  function preserveLegacyCase(original, corrected) {
+    if (original === original.toUpperCase()) return corrected.toUpperCase();
+    if (original[0] === original[0].toUpperCase()) {
+      return corrected[0].toUpperCase() + corrected.slice(1);
+    }
+    return corrected;
+  }
+
+  function migrateLegacyValue(value) {
+    if (Array.isArray(value)) return value.map(migrateLegacyValue);
+    if (value && typeof value === "object") {
+      return Object.fromEntries(
+        Object.entries(value).map(([key, entry]) => [key, migrateLegacyValue(entry)])
+      );
+    }
+    if (typeof value !== "string") return value;
+    return Object.entries(legacyAccentMap).reduce((text, [plain, corrected]) => (
+      text.replace(new RegExp(`\\b${plain}\\b`, "giu"), (match) => preserveLegacyCase(match, corrected))
+    ), value);
+  }
+
   function normalizeState(rawState) {
-    const state = Object.assign(clone(defaultState), rawState || {});
+    const legacyVersion = Number(rawState?.version || 0);
+    const incomingState = rawState && legacyVersion < defaultState.version
+      ? migrateLegacyValue(rawState)
+      : rawState;
+    const state = Object.assign(clone(defaultState), incomingState || {});
     state.preferences = Object.assign(clone(defaultState.preferences), state.preferences || {});
     state.session = Object.assign(clone(defaultState.session), state.session || {});
+    state.student = Object.assign(clone(defaultState.student), state.student || {});
+    state.student.name = defaultState.student.name;
+    if (legacyVersion < defaultState.version) {
+      state.student.career = defaultState.student.career;
+      state.student.semester = defaultState.student.semester;
+    }
     state.progressSeries = state.progressSeries || clone(defaultState.progressSeries);
+    state.subjects = (state.subjects || []).map((subject) => {
+      const base = defaultState.subjects.find((candidate) => candidate.code === subject.code) || {};
+      const normalized = Object.assign({}, base, subject);
+      if (legacyVersion < defaultState.version && base.code) {
+        normalized.name = base.name;
+        normalized.teacher = base.teacher;
+        normalized.schedule = base.schedule;
+      }
+      return normalized;
+    });
     state.enrollment = (state.enrollment || []).map((item) => {
       const base = defaultState.enrollment.find((candidate) => candidate.nrc === item.nrc) || {};
       const normalized = Object.assign({}, base, item);
@@ -273,8 +365,8 @@
         ? "Inscrita"
         : item.seatsAvailable <= 0
           ? "Sin disponibilidad"
-          : item.hold === "Revision"
-            ? "Requiere revision"
+          : item.hold === "Revisión"
+            ? "Requiere revisión"
             : item.seatsAvailable <= 3
               ? "Cupo limitado"
               : "Disponible",
@@ -287,8 +379,8 @@
         ? "Inscrita"
         : conflicts.length
           ? `Choque con ${conflicts[0].subject}`
-          : item.hold === "Revision"
-            ? "Requiere validacion"
+          : item.hold === "Revisión"
+            ? "Requiere validación"
             : "Sin choque"
     });
   }
@@ -308,7 +400,7 @@
     const selectedCount = selectedEnrollment().length;
     const activeCredits = 42 + (selectedCount * 8);
     const activeSubjects = 6 + selectedCount;
-    const creditsMetric = state.metrics.find((metric) => metric.label === "Creditos activos");
+    const creditsMetric = state.metrics.find((metric) => metric.label === "Créditos activos");
     if (creditsMetric) {
       creditsMetric.value = activeCredits;
       creditsMetric.trend = `${activeSubjects} materias`;
@@ -352,7 +444,7 @@
       const item = state.enrollment.find((candidate) => candidate.nrc === nrc);
       if (!item) return { ok: false, reason: "Materia no encontrada" };
       if (item.status === "selected") return { ok: true, alreadySelected: true, item: withEnrollmentMeta(item) };
-      if (item.hold !== "Libre") return { ok: false, reason: "La materia requiere revision de control escolar", item: withEnrollmentMeta(item) };
+      if (item.hold !== "Libre") return { ok: false, reason: "La materia requiere revisión de control escolar", item: withEnrollmentMeta(item) };
       if (item.seatsAvailable <= 0) return { ok: false, reason: "No hay disponibilidad en este grupo", item: withEnrollmentMeta(item) };
 
       const conflicts = findConflicts(item);
@@ -519,7 +611,7 @@
 
       selectedItems.forEach((item, index) => {
         if (item.seatsAvailable <= 0) errors.push(`${item.subject}: sin disponibilidad.`);
-        if (item.hold !== "Libre") warnings.push(`${item.subject}: requiere revision.`);
+        if (item.hold !== "Libre") warnings.push(`${item.subject}: requiere revisión.`);
         selectedItems.slice(index + 1).forEach((other) => {
           if (hasOverlap(item, other)) errors.push(`${item.subject} choca con ${other.subject}.`);
         });
@@ -534,8 +626,8 @@
 
       const results = nrcs.map((nrc) => this.enroll(nrc));
       this.createNotification({
-        type: "Inscripcion",
-        title: "Tu seleccion de materias fue confirmada.",
+        type: "Inscripción",
+        title: "Tu selección de materias fue confirmada.",
         time: "Ahora",
         unread: true
       });
@@ -553,7 +645,7 @@
       const note = Object.assign({
         id: `n${Date.now()}`,
         type: "Sistema",
-        title: "Nueva notificacion del sistema.",
+        title: "Nueva notificación del sistema.",
         time: "Ahora",
         unread: true
       }, payload || {});
@@ -565,9 +657,9 @@
       return {
         metrics: clone(state.adminMetrics),
         avoidedErrors: 128,
-        peakLoad: "Semana de inscripcion",
+        peakLoad: "Semana de inscripción",
         uxKpis: [
-          { metric: "Tiempo de inscripcion", before: "25-40 min", after: "5-10 min", improvement: "70%" },
+          { metric: "Tiempo de inscripción", before: "25-40 min", after: "5-10 min", improvement: "70%" },
           { metric: "Errores por usuario", before: "3-5", after: "0-1", improvement: "80%" },
           { metric: "Abandono del proceso", before: "30%", after: "5%", improvement: "83%" }
         ]
@@ -595,7 +687,7 @@
           if (!validateIdentity(user)) {
             resolve({
               ok: false,
-              message: "Usa una matricula valida, correo institucional @uacj.mx o telefono registrado."
+              message: "Usa una matrícula válida, correo institucional @uacj.mx o teléfono registrado."
             });
             return;
           }

@@ -20,16 +20,16 @@
       return blockedPrefixes.some((prefix) => tooltip.toLowerCase().startsWith(prefix)) ? "" : element.dataset.actionTooltip;
     }
     const label = element.getAttribute("aria-label") || element.textContent.trim().replace(/\s+/g, " ");
-    if (element.matches("[data-quick-menu-toggle]")) return "Muestra opciones rapidas.";
-    if (element.matches("[data-mobile-home-open]")) return "Muestra accesos moviles.";
-    if (element.matches("[data-mobile-home-close]")) return "Oculta los accesos moviles.";
+    if (element.matches("[data-quick-menu-toggle]")) return "Muestra opciones rápidas.";
+    if (element.matches("[data-mobile-home-open]")) return "Muestra accesos móviles.";
+    if (element.matches("[data-mobile-home-close]")) return "Oculta los accesos móviles.";
     if (element.matches("[data-theme-toggle]")) return "Cambia entre modo claro y oscuro.";
     if (element.matches("[data-global-search-open]")) return "Busca materias, pagos, avisos, tareas y soporte.";
-    if (element.matches("[data-sidebar-toggle], [data-menu-toggle]")) return "Muestra u oculta el menu de navegacion.";
+    if (element.matches("[data-sidebar-toggle], [data-menu-toggle]")) return "Muestra u oculta el menú de navegación.";
     if (element.matches("[data-enroll-action]")) return "Selecciona la materia si no tiene bloqueo.";
-    if (element.matches("[data-review-action]")) return "Solicita revision de control escolar.";
+    if (element.matches("[data-review-action]")) return "Solicita revisión de control escolar.";
     if (element.matches("[data-reset-portal]")) return "Restaura el estado base del portal.";
-    if (element.matches("[data-logout-session]")) return "Cierra tu sesion actual.";
+    if (element.matches("[data-logout-session]")) return "Cierra tu sesión actual.";
     return "";
   }
 

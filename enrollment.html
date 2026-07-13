@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Inscripcion | UACJ Smart Campus</title>
+  <title>Inscripción | UACJ Smart Campus</title>
   <link rel="stylesheet" href="css/style.css?v=20260514m58">
 </head>
 <body>
@@ -11,12 +11,12 @@
   <canvas class="particle-canvas" data-particles></canvas>
   <div class="page-shell">
     <aside class="sidebar">
-      <a class="brand" href="index.html"><span class="brand-mark">U</span><span><strong>Smart Campus</strong><small>Inscripcion IA</small></span></a>
+      <a class="brand" href="index.html"><span class="brand-mark">U</span><span><strong>Smart Campus</strong><small>Inscripción IA</small></span></a>
       <nav class="side-nav">
         <a href="dashboard-student.html" data-nav-link="student"><i data-lucide="layout-dashboard"></i> Inicio</a>
         <a href="subjects.html" data-nav-link="subjects"><i data-lucide="book-open"></i> Materias</a>
         <a href="curriculum.html" data-nav-link="curriculum"><i data-lucide="network"></i> Mapa curricular</a>
-        <a href="enrollment.html" data-nav-link="enrollment"><i data-lucide="clipboard-check"></i> Inscripcion</a>
+        <a href="enrollment.html" data-nav-link="enrollment"><i data-lucide="clipboard-check"></i> Inscripción</a>
         <a href="calendar.html" data-nav-link="calendar"><i data-lucide="calendar-days"></i> Calendario</a>
         <a href="notifications.html" data-nav-link="notifications"><i data-lucide="bell"></i> Avisos</a>
         <a href="payments.html" data-nav-link="payments"><i data-lucide="credit-card"></i> Pagos</a>
@@ -26,39 +26,39 @@
     </aside>
     <main class="page-main">
       <header class="dashboard-topbar">
-        <button class="icon-button" type="button" data-sidebar-toggle aria-label="Mostrar menu"><i data-lucide="menu"></i></button>
-        <button class="icon-button search-trigger" type="button" data-global-search-open aria-label="Mostrar busqueda global"><i data-lucide="search"></i><span class="sr-only">Buscar</span></button>
+        <button class="icon-button" type="button" data-sidebar-toggle aria-label="Mostrar menú"><i data-lucide="menu"></i></button>
+        <button class="icon-button search-trigger" type="button" data-global-search-open aria-label="Mostrar búsqueda global"><i data-lucide="search"></i><span class="sr-only">Buscar</span></button>
         <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar tema"><i data-lucide="sun"></i><span>Tema</span></button>
       </header>
       <section class="page-content">
         <div class="page-title reveal">
-          <div><span class="eyebrow">Inscripcion inteligente</span><h1>Modulo de inscripcion</h1><p>Consulta NRC, modalidad, choques de horario, disponibilidad y recomendacion antes de confirmar.</p></div>
+          <div><span class="eyebrow">Inscripción inteligente</span><h1>Módulo de inscripción</h1><p>Consulta NRC, modalidad, choques de horario, disponibilidad y recomendación antes de confirmar.</p></div>
           <button class="button button-primary" type="button" data-apply-plan><i data-lucide="wand-sparkles"></i> Aplicar plan sugerido</button>
         </div>
         <article class="content-panel wizard-panel reveal">
           <div class="panel-header">
             <div>
-              <h2>Ruta clara de inscripcion</h2>
+              <h2>Ruta clara de inscripción</h2>
               <p>Elige materias, revisa compatibilidad y confirma cuando el portal indique que la disponibilidad es segura.</p>
             </div>
             <span class="chip success" data-wizard-state>Listo para validar</span>
           </div>
           <div class="enrollment-flow-grid">
             <div class="wizard-control-stack">
-              <div class="wizard-stepper" data-enrollment-wizard aria-label="Progreso del flujo de inscripcion"></div>
+              <div class="wizard-stepper" data-enrollment-wizard aria-label="Progreso del flujo de inscripción"></div>
               <div class="wizard-actions">
-                <button class="button button-ghost" type="button" data-validate-selection><i data-lucide="shield-check"></i> Validar seleccion</button>
-                <button class="button button-primary" type="button" data-confirm-enrollment><i data-lucide="badge-check"></i> Confirmar inscripcion</button>
+                <button class="button button-ghost" type="button" data-validate-selection><i data-lucide="shield-check"></i> Validar selección</button>
+                <button class="button button-primary" type="button" data-confirm-enrollment><i data-lucide="badge-check"></i> Confirmar inscripción</button>
               </div>
               <span class="mini-label" data-validation-summary>Selecciona o aplica el plan sugerido para simular el proceso completo.</span>
             </div>
             <section class="enrollment-confirmation" data-enrollment-confirmation aria-live="polite">
               <div class="confirmation-orbit" aria-hidden="true"></div>
-              <span class="eyebrow">Verificacion final</span>
+              <span class="eyebrow">Verificación final</span>
               <h3>Materias listas para confirmar</h3>
-              <p>Cuando confirmes, el portal validara rapidamente NRC, horarios, disponibilidad y condiciones academicas antes de mostrar el resumen.</p>
+              <p>Cuando confirmes, el portal validará rápidamente NRC, horarios, disponibilidad y condiciones académicas antes de mostrar el resumen.</p>
               <div class="validation-stream" data-validation-stream>
-                <span>Esperando seleccion</span>
+                <span>Esperando selección</span>
                 <span>Horario</span>
                 <span>Disponibilidad</span>
                 <span>Condiciones</span>
@@ -67,7 +67,7 @@
           </div>
         </article>
         <article class="content-panel reveal">
-          <div class="panel-header"><h2>Materias recomendadas</h2><span class="chip success">Sin choques criticos</span></div>
+          <div class="panel-header"><h2>Materias recomendadas</h2><span class="chip success">Sin choques críticos</span></div>
           <div class="table-wrap">
             <table>
               <thead>
@@ -78,7 +78,7 @@
                   <th>Horario</th>
                   <th>Disponibilidad</th>
                   <th>Ajuste</th>
-                  <th>Accion</th>
+                  <th>Acción</th>
                 </tr>
               </thead>
               <tbody data-enrollment-table></tbody>
@@ -111,7 +111,6 @@
   <script src="js/page-motion/enrollment-motion.js?v=20260514v12"></script>
 </body>
 </html>
-
 
 
 

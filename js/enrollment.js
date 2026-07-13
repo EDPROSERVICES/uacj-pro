@@ -3,14 +3,14 @@
     try {
       if (window.lucide) window.lucide.createIcons();
     } catch (error) {
-      console.warn("Iconos de inscripcion omitidos", error);
+      console.warn("Íconos de inscripción omitidos", error);
     }
   }
 
   function actionLabel(item) {
     if (item.status === "selected") return "Inscrita";
-    if (item.status === "review") return "Revision enviada";
-    return item.hold === "Libre" ? "Inscribir" : "Solicitar revision";
+    if (item.status === "review") return "Revisión enviada";
+    return item.hold === "Libre" ? "Inscribir" : "Solicitar revisión";
   }
 
   function actionIcon(item) {
@@ -63,7 +63,7 @@
         <td>${item.subject}</td>
         <td><span class="chip">${item.mode}</span></td>
         <td><span class="chip ${conflictClass(item)}">${item.conflict}</span><small class="mini-label">${item.scheduleLabel || ""}</small></td>
-        <td><span class="chip ${item.availabilityClass || "warning"}">${item.availability || "Requiere revision"}</span></td>
+        <td><span class="chip ${item.availabilityClass || "warning"}">${item.availability || "Requiere revisión"}</span></td>
         <td>
           <div class="progress-track"><span class="progress-fill" data-progress="${item.match}"></span></div>
           <small class="mini-label">${item.recommendation}</small>
@@ -112,11 +112,11 @@
     if (type === "idle") {
       panel.innerHTML = `
         <div class="confirmation-orbit" aria-hidden="true"></div>
-        <span class="eyebrow">Verificacion final</span>
+        <span class="eyebrow">Verificación final</span>
         <h3>Materias listas para confirmar</h3>
-        <p>Cuando confirmes, el portal validara rapidamente NRC, horarios, disponibilidad y condiciones academicas antes de mostrar el resumen.</p>
+        <p>Cuando confirmes, el portal validará rápidamente NRC, horarios, disponibilidad y condiciones académicas antes de mostrar el resumen.</p>
         <div class="validation-stream" data-validation-stream>
-          <span>Esperando seleccion</span>
+          <span>Esperando selección</span>
           <span>Horario</span>
           <span>Disponibilidad</span>
           <span>Condiciones</span>
@@ -128,11 +128,11 @@
     if (type === "warning") {
       panel.innerHTML = `
         <div class="confirmation-orbit" aria-hidden="true"></div>
-          <span class="eyebrow">Atencion requerida</span>
+          <span class="eyebrow">Atención requerida</span>
           <h3>No hay materias seleccionadas</h3>
-          <p>Agrega materias o aplica el plan sugerido antes de confirmar tu inscripcion.</p>
+          <p>Agrega materias o aplica el plan sugerido antes de confirmar tu inscripción.</p>
           <div class="validation-stream">
-            <span class="is-checking">Seleccion pendiente</span>
+            <span class="is-checking">Selección pendiente</span>
             <span>Horario</span>
             <span>Disponibilidad</span>
             <span>Condiciones</span>
@@ -147,7 +147,7 @@
         <div class="confirmation-orbit" aria-hidden="true"></div>
         <span class="eyebrow">Validando datos</span>
         <h3>Procesando ${count} materia(s)</h3>
-        <p>Estamos cruzando NRC, compatibilidad de horario, disponibilidad y condiciones academicas.</p>
+        <p>Estamos cruzando NRC, compatibilidad de horario, disponibilidad y condiciones académicas.</p>
         <div class="validation-stream" data-validation-stream>
           <span data-step="nrc">NRC</span>
           <span data-step="horario">Horario</span>
@@ -162,9 +162,9 @@
       const items = payload.items || [];
       panel.innerHTML = `
         <div class="confirmation-orbit" aria-hidden="true"></div>
-        <span class="eyebrow">Inscripcion confirmada</span>
+        <span class="eyebrow">Inscripción confirmada</span>
         <h3>${items.length} materia(s) validadas</h3>
-        <p>Tu carga academica quedo confirmada y se genero una notificacion con el resumen.</p>
+        <p>Tu carga académica quedó confirmada y se generó una notificación con el resumen.</p>
         <div class="confirmation-list">
           ${items.map((item, index) => `
             <article class="confirmation-card" style="animation-delay:${index * 90}ms">
@@ -213,7 +213,7 @@
       <div class="confirmation-toast-header">
         <span class="toast-status-dot" aria-hidden="true"></span>
         <div>
-          <strong>Inscripcion confirmada</strong>
+          <strong>Inscripción confirmada</strong>
           <span>${items.length} materia(s) validadas en ruta segura</span>
         </div>
       </div>
@@ -260,7 +260,7 @@
 
     const state = document.querySelector("[data-wizard-state]");
     if (state) {
-      state.textContent = hasErrors ? "Error detectado" : hasWarnings ? "Advertencia activa" : selectedCount ? "Seleccion validada" : "Listo para validar";
+      state.textContent = hasErrors ? "Error detectado" : hasWarnings ? "Advertencia activa" : selectedCount ? "Selección validada" : "Listo para validar";
       state.className = `chip ${hasErrors ? "danger" : hasWarnings ? "warning" : "success"}`;
     }
   }
@@ -286,7 +286,7 @@
 
       const message = needsReview
         ? `${subject}: solicitud enviada a control escolar.`
-        : `${subject}: materia agregada a tu carga academica.`;
+        : `${subject}: materia agregada a tu carga académica.`;
       window.CampusUI?.toast(message, needsReview ? "warning" : "success");
       renderEnrollment();
     });
@@ -306,7 +306,7 @@
         ? `${result.selected.length} materia(s) agregadas`
         : "Sin materias nuevas";
       const skippedText = result.skipped.length
-        ? `; ${result.skipped.length} omitida(s) por choque o condicion academica.`
+        ? `; ${result.skipped.length} omitida(s) por choque o condición académica.`
         : ".";
       window.CampusUI?.toast(`${selectedText}${skippedText}`, result.skipped.length ? "warning" : "success");
       const conflict = result.skipped.find((item) => /choque/i.test(item.reason || ""));
@@ -321,10 +321,10 @@
       const summary = document.querySelector("[data-validation-summary]");
       if (summary) {
         summary.textContent = validation?.ok
-          ? `Seleccion valida con ${validation.warnings.length} advertencia(s).`
+          ? `Selección válida con ${validation.warnings.length} advertencia(s).`
           : validation.errors.join(" ");
       }
-      window.CampusUI?.toast(validation?.ok ? "Seleccion validada correctamente." : "La seleccion tiene errores por corregir.", validation?.ok ? "success" : "warning");
+      window.CampusUI?.toast(validation?.ok ? "Selección validada correctamente." : "La selección tiene errores por corregir.", validation?.ok ? "success" : "warning");
     });
 
     document.addEventListener("click", (event) => {
@@ -346,7 +346,7 @@
         const result = window.CampusAPI?.submitEnrollment?.(selected);
         if (summary) {
           summary.textContent = result?.ok
-            ? "Inscripcion confirmada y notificacion generada."
+            ? "Inscripción confirmada y notificación generada."
             : "No se pudo confirmar: " + (result?.validation?.errors || []).join(" ");
         }
         renderWizard(result?.validation);
@@ -356,10 +356,10 @@
         } else {
           setConfirmationState("warning");
         }
-        window.CampusUI?.toast(result?.ok ? "Inscripcion confirmada." : "Corrige los errores antes de confirmar.", result?.ok ? "success" : "warning");
+        window.CampusUI?.toast(result?.ok ? "Inscripción confirmada." : "Corrige los errores antes de confirmar.", result?.ok ? "success" : "warning");
       }).catch(() => {
         setConfirmationState("warning");
-        window.CampusUI?.toast("No fue posible completar la validacion visual.", "warning");
+        window.CampusUI?.toast("No fue posible completar la validación visual.", "warning");
       }).finally(() => {
         confirmButton.disabled = false;
       });
